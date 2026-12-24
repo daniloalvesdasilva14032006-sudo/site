@@ -1,0 +1,2303 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pare de Improvisar na Quadra — Kit Completo | Arcanjo Tênis</title>
+  <meta name="description" content="Biomecânica real com o Coach 3D, 200 fichas táticas & drills desenhados na quadra, jogos com bola viva e planos de aula prontos de 60 minutos. E-book oficial Arcanjo Tênis." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Outfit:ital,wght@0,700;0,800;0,900;1,800;1,900&family=Plus+Jakarta+Sans:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,500&display=swap" rel="stylesheet" />
+  <style>
+    /* =====================================================================
+       ARCANJO TÊNIS — EDITORIAL LANDING PAGE (LIGHT + DARK THEME)
+       Inspiração estrutural editorial limpa + Identidade Arcanjo Tênis
+       Botões de compra em Verde Esmeralda 3D de alta conversão
+       ===================================================================== */
+    :root {
+      --bg: #faf5ef;
+      --bg-alt: #f3ece2;
+      --surface: #ffffff;
+      --surface-tint: #f5ebe0;
+      --surface-green-tint: #eefaf2;
+      --ink: #16110d;
+      --ink-soft: #433a33;
+      --muted: #7c7066;
+      --border: #e6ddd2;
+      --border-strong: #d5c8b9;
+
+      /* Cores Arcanjo Tênis */
+      --green: #16a34a;
+      --green-bright: #22c55e;
+      --green-dark: #15803d;
+      --green-lip: #14532d;
+      --green-soft: rgba(22, 163, 74, 0.12);
+      --lime: #c8e636;
+      --lime-ink: #16110d;
+      --clay: #e8692c;
+      --clay-soft: rgba(232, 105, 44, 0.14);
+      --red: #b3261e;
+      --navy: #0c1424;
+
+      --shadow-sm: 0 2px 10px rgba(22, 17, 13, 0.05);
+      --shadow-md: 0 10px 30px rgba(22, 17, 13, 0.08);
+      --shadow-book: 0 22px 46px rgba(12, 20, 36, 0.28), 0 6px 14px rgba(12, 20, 36, 0.16);
+      --radius-sm: 10px;
+      --radius-md: 16px;
+      --radius-lg: 22px;
+
+      --font-display: 'Outfit', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      --font-body: 'Plus Jakarta Sans', 'Segoe UI', system-ui, -apple-system, sans-serif;
+      --font-tech: 'Barlow Condensed', 'Arial Narrow', sans-serif;
+    }
+
+    [data-theme="dark"] {
+      --bg: #070a09;
+      --bg-alt: #0c1210;
+      --surface: #101815;
+      --surface-tint: #15211c;
+      --surface-green-tint: #0d2217;
+      --ink: #f2f7f4;
+      --ink-soft: #cfe0d7;
+      --muted: #8fa399;
+      --border: #1d2d25;
+      --border-strong: #284637;
+      --shadow-sm: 0 2px 12px rgba(0, 0, 0, 0.35);
+      --shadow-md: 0 14px 36px rgba(0, 0, 0, 0.5);
+      --shadow-book: 0 26px 56px rgba(0, 0, 0, 0.72);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: var(--font-body);
+      background: var(--bg);
+      color: var(--ink);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+      transition: background 0.22s ease, color 0.22s ease;
+    }
+
+    img { max-width: 100%; display: block; }
+    a { color: inherit; }
+
+    .container {
+      width: 100%;
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 22px;
+    }
+
+    /* ================= EYEBROW KICKER (4-DOT SIGNATURE) ================= */
+    .kicker {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 11.5px;
+      font-weight: 800;
+      letter-spacing: 0.13em;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 12px;
+    }
+    .kicker .dots {
+      display: inline-flex;
+      gap: 3px;
+      align-items: center;
+    }
+    .kicker .dots i {
+      width: 4.5px;
+      height: 4.5px;
+      border-radius: 50%;
+      background: var(--green);
+      display: block;
+    }
+    .kicker.clay { color: var(--clay); }
+    .kicker.clay .dots i { background: var(--clay); }
+
+    /* ================= GREEN 3D BUY BUTTONS ================= */
+    .btn-buy {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      background: linear-gradient(180deg, #22c55e 0%, #16a34a 100%);
+      color: #ffffff !important;
+      text-decoration: none;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 17px;
+      letter-spacing: 0.01em;
+      padding: 16px 30px;
+      border-radius: 13px;
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      box-shadow: 0 4px 0 var(--green-lip), 0 12px 24px rgba(22, 163, 74, 0.28);
+      cursor: pointer;
+      transition: transform 0.12s ease, box-shadow 0.15s ease, filter 0.15s ease;
+      text-align: center;
+    }
+    .btn-buy:hover {
+      filter: brightness(1.06);
+      transform: translateY(-2px);
+      box-shadow: 0 6px 0 var(--green-lip), 0 16px 30px rgba(22, 163, 74, 0.36);
+    }
+    .btn-buy:active {
+      transform: translateY(2px);
+      box-shadow: 0 2px 0 var(--green-lip), 0 6px 14px rgba(22, 163, 74, 0.26);
+    }
+    .btn-buy.full { width: 100%; }
+    .btn-buy.sm {
+      font-size: 13.5px;
+      padding: 10px 16px;
+      border-radius: 10px;
+      white-space: nowrap;
+      flex-shrink: 0;
+      box-shadow: 0 3px 0 var(--green-lip), 0 6px 14px rgba(22, 163, 74, 0.24);
+    }
+    .btn-buy.outline-green {
+      background: transparent;
+      color: var(--green) !important;
+      border: 2px solid var(--green);
+      box-shadow: 0 3px 0 rgba(22, 163, 74, 0.22);
+    }
+    .btn-buy.outline-green:hover {
+      background: var(--green);
+      color: #ffffff !important;
+      box-shadow: 0 5px 0 var(--green-lip), 0 12px 22px rgba(22, 163, 74, 0.28);
+    }
+
+    /* ================= CLEAN STICKY HEADER ================= */
+    header.topo {
+      position: sticky;
+      top: 0;
+      z-index: 80;
+      background: color-mix(in srgb, var(--surface) 94%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .topo-in {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 12px 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      flex-shrink: 0;
+    }
+    .brand img {
+      width: 42px;
+      height: 42px;
+      border-radius: 10px;
+      object-fit: cover;
+      border: 1px solid rgba(34, 197, 94, 0.35);
+      box-shadow: 0 3px 10px rgba(12, 20, 36, 0.16);
+    }
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.08;
+    }
+    .brand-name {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 17px;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+    }
+    .brand-name span { color: var(--green); }
+    .brand-tag {
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-top: 2px;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+    .nav-links a {
+      text-decoration: none;
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--ink-soft);
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: color 0.15s;
+    }
+    .nav-links a:hover { color: var(--green); }
+    .nav-links a.pill-active {
+      background: var(--lime);
+      color: var(--lime-ink);
+      font-weight: 800;
+      padding: 5px 13px;
+      border-radius: 999px;
+    }
+
+    .topo-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .tema-btn {
+      width: 39px;
+      height: 39px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      transition: border-color 0.15s, transform 0.15s;
+    }
+    .tema-btn:hover { border-color: var(--green); transform: scale(1.04); }
+
+    /* ================= HERO SECTION ================= */
+    .ev-hero {
+      padding: 54px 0 46px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.24fr 0.86fr;
+      gap: 48px;
+      align-items: center;
+    }
+    .ev-hero h1 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(42px, 5.4vw, 66px);
+      line-height: 0.99;
+      letter-spacing: -0.03em;
+      margin: 0 0 18px;
+      color: var(--ink);
+    }
+    .ev-hero h1 em {
+      font-style: italic;
+      color: var(--green);
+      display: inline-block;
+    }
+    .ev-sub {
+      font-size: 18px;
+      line-height: 1.55;
+      color: var(--ink-soft);
+      max-width: 550px;
+      margin: 0 0 24px;
+    }
+    .ev-pontos {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .ev-pontos li {
+      display: flex;
+      align-items: center;
+      gap: 11px;
+      font-size: 15.5px;
+      color: var(--ink);
+    }
+    .ev-pontos li::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--lime);
+      border: 1.5px solid #86a310;
+      flex-shrink: 0;
+    }
+    .hero-cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 16px;
+    }
+    .btn-ghost-link {
+      font-size: 14.5px;
+      font-weight: 700;
+      color: var(--ink-soft);
+      text-decoration: none;
+      border-bottom: 2px solid var(--border-strong);
+      padding-bottom: 2px;
+      transition: color 0.15s, border-color 0.15s;
+    }
+    .btn-ghost-link:hover { color: var(--green); border-color: var(--green); }
+
+    .ev-mini {
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 12px;
+    }
+    .ev-mini span {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+    }
+
+    /* Tilted Editorial Book Cover Mockup (Arcanjo Tênis) */
+    .book-stage {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      perspective: 1100px;
+    }
+    .book-cover {
+      position: relative;
+      width: 360px;
+      max-width: 100%;
+      aspect-ratio: 3 / 4.18;
+      border-radius: 10px 18px 18px 10px;
+      background: linear-gradient(165deg, #0b1322 0%, #111b2e 52%, #0a101c 100%);
+      color: #ffffff;
+      overflow: hidden;
+      transform: rotate(-2.8deg);
+      box-shadow: var(--shadow-book);
+      border: 1px solid rgba(34, 197, 94, 0.25);
+      transition: transform 0.35s cubic-bezier(.2,.8,.2,1), box-shadow 0.35s ease;
+      display: flex;
+      flex-direction: column;
+    }
+    .book-cover:hover {
+      transform: rotate(-0.6deg) translateY(-6px);
+      box-shadow: 0 30px 60px rgba(12, 20, 36, 0.36), 0 0 0 1px rgba(34, 197, 94, 0.45);
+    }
+    /* Book spine highlight */
+    .book-cover::before {
+      content: "";
+      position: absolute;
+      inset: 0 auto 0 0;
+      width: 18px;
+      background: linear-gradient(90deg, rgba(255,255,255,0.20) 0%, rgba(255,255,255,0.04) 45%, rgba(0,0,0,0.35) 100%);
+      z-index: 5;
+      pointer-events: none;
+    }
+    .book-top {
+      position: relative;
+      z-index: 3;
+      padding: 24px 24px 14px 32px;
+    }
+    .book-crest-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+    }
+    .book-eyebrow {
+      font-family: var(--font-tech);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--lime);
+    }
+    .book-crest {
+      width: 44px;
+      height: 44px;
+      border-radius: 10px;
+      border: 1px solid rgba(34, 197, 94, 0.4);
+      object-fit: cover;
+    }
+    .book-title {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 32px;
+      line-height: 1.0;
+      letter-spacing: -0.02em;
+      margin: 0 0 8px;
+      color: #ffffff;
+    }
+    .book-title span { color: #4ade80; }
+    .book-sub {
+      font-size: 12px;
+      line-height: 1.42;
+      color: #b7c4d6;
+      margin: 0;
+    }
+    .book-art {
+      position: relative;
+      flex: 1;
+      margin-top: 10px;
+      overflow: hidden;
+      background: linear-gradient(180deg, #123c2b 0%, #15803d 30%, #166534 100%);
+    }
+    /* Subtle horizontal court bands inspired by Madeireira cover */
+    .book-art::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: repeating-linear-gradient(
+        180deg,
+        rgba(34, 197, 94, 0.16) 0px,
+        rgba(34, 197, 94, 0.16) 24px,
+        rgba(12, 20, 36, 0.18) 24px,
+        rgba(12, 20, 36, 0.18) 48px
+      );
+      z-index: 1;
+      pointer-events: none;
+    }
+    .book-art img {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 14%;
+      filter: contrast(1.04) saturate(1.06);
+    }
+    .book-footer-badge {
+      position: absolute;
+      left: 28px;
+      bottom: 16px;
+      z-index: 4;
+      background: #ffffff;
+      color: #0c1424;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 11.5px;
+      padding: 6px 12px;
+      border-radius: 6px;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.35);
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+    }
+    .book-footer-badge img {
+      width: 18px;
+      height: 18px;
+      border-radius: 4px;
+    }
+
+    /* ================= ORIGIN STORY ================= */
+    .ev-historia {
+      padding: 40px 0 56px;
+    }
+    .historia-in {
+      max-width: 680px;
+      margin: 0 auto;
+    }
+    .ev-cena {
+      font-size: 20px;
+      line-height: 1.58;
+      font-style: italic;
+      color: var(--ink-soft);
+      margin: 0 0 20px;
+    }
+    .historia-in p {
+      font-size: 17px;
+      line-height: 1.68;
+      color: var(--ink-soft);
+      margin: 0 0 18px;
+    }
+    .ev-grande {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(25px, 3.2vw, 33px);
+      line-height: 1.22;
+      letter-spacing: -0.02em;
+      color: var(--ink) !important;
+      margin: 26px 0 !important;
+    }
+    .ev-grande span { color: var(--green); }
+
+    /* ================= GENERIC SECTION HEADER ================= */
+    .ev-secao {
+      padding: 58px 0;
+    }
+    .sec-head {
+      margin-bottom: 28px;
+    }
+    .sec-head h2 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(30px, 3.8vw, 44px);
+      line-height: 1.08;
+      letter-spacing: -0.025em;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+    .sec-head p {
+      font-size: 16.5px;
+      color: var(--ink-soft);
+      margin: 0;
+      max-width: 660px;
+    }
+
+    /* ================= INTERACTIVE OPEN BOOK SPREAD (#amostra) ================= */
+    .spread {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+      position: relative;
+    }
+    /* Realistic book spine shadow in center */
+    .spread::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 34px;
+      transform: translateX(-50%);
+      background: linear-gradient(90deg, rgba(22,17,13,0) 0%, rgba(22,17,13,0.065) 48%, rgba(22,17,13,0.10) 50%, rgba(22,17,13,0.04) 54%, rgba(22,17,13,0) 100%);
+      pointer-events: none;
+    }
+    [data-theme="dark"] .spread::after {
+      background: linear-gradient(90deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.38) 50%, rgba(0,0,0,0) 100%);
+    }
+    .folha {
+      padding: 32px 34px 30px;
+      display: flex;
+      flex-direction: column;
+    }
+    .folha.esq { border-right: 1px solid var(--border); }
+
+    .folha-topo {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      border-bottom: 1.5px solid var(--border);
+      padding-bottom: 10px;
+      margin-bottom: 14px;
+      font-family: var(--font-tech);
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--muted);
+    }
+    .folha-topo strong {
+      color: var(--green);
+      font-size: 15px;
+    }
+    .folha h3 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 22px;
+      line-height: 1.18;
+      margin: 0 0 14px;
+      color: var(--ink);
+    }
+
+    /* Interactive SVG Court Box */
+    .svg-box {
+      border: 1.5px solid var(--border-strong);
+      border-radius: 12px;
+      overflow: hidden;
+      background: #0d1a2d;
+      margin-bottom: 10px;
+      position: relative;
+    }
+    .svg-box svg {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .court-marker {
+      cursor: pointer;
+      transition: transform 0.16s ease;
+    }
+    .court-marker:hover .m-circle {
+      filter: brightness(1.15);
+    }
+    .court-marker.active .m-ring {
+      opacity: 1;
+      animation: pulseRing 1.4s ease-out infinite;
+    }
+    @keyframes pulseRing {
+      0% { stroke-width: 2.5; opacity: 0.95; r: 16; }
+      100% { stroke-width: 0.5; opacity: 0; r: 26; }
+    }
+
+    .dica-live {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--green);
+      background: var(--surface-green-tint);
+      border: 1px solid rgba(22, 163, 74, 0.25);
+      border-radius: 8px;
+      padding: 7px 11px;
+      margin-bottom: 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .legenda-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .legenda-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 13.5px;
+      line-height: 1.42;
+      padding: 6px 8px;
+      border-radius: 8px;
+      cursor: pointer;
+      color: var(--ink-soft);
+      transition: background 0.15s ease, color 0.15s ease;
+    }
+    .legenda-item:hover { background: var(--bg-alt); }
+    .legenda-item.active {
+      background: var(--surface-tint);
+      color: var(--ink);
+      font-weight: 600;
+    }
+    .leg-num {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: var(--ink);
+      color: var(--bg);
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .legenda-item.active .leg-num {
+      background: var(--green);
+      color: #ffffff;
+    }
+
+    .box-erro {
+      background: var(--surface-tint);
+      border-radius: 12px;
+      padding: 14px 16px;
+      margin-top: auto;
+    }
+    .box-erro h4, .pg-sec h4 {
+      font-family: var(--font-tech);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--clay);
+      margin: 0 0 6px;
+    }
+    .box-erro p {
+      margin: 0;
+      font-size: 13.8px;
+      line-height: 1.54;
+      color: var(--ink-soft);
+    }
+
+    .pg-sec { margin-bottom: 18px; }
+    .pg-sec p {
+      margin: 0;
+      font-size: 14.3px;
+      line-height: 1.62;
+      color: var(--ink-soft);
+    }
+    .pg-sec p strong { color: var(--ink); }
+
+    .box-drill {
+      border-left: 4px solid var(--green);
+      background: var(--surface-green-tint);
+      padding: 13px 16px;
+      border-radius: 0 10px 10px 0;
+      margin-bottom: 18px;
+    }
+    .box-drill h4 {
+      font-family: var(--font-tech);
+      font-size: 13px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--green);
+      margin: 0 0 6px;
+    }
+    .box-drill p {
+      margin: 0;
+      font-size: 13.8px;
+      line-height: 1.56;
+      color: var(--ink-soft);
+    }
+
+    .box-na-quadra {
+      margin-top: auto;
+      background: var(--navy);
+      color: #ffffff;
+      border-radius: 12px;
+      padding: 15px 18px;
+      border: 1px solid rgba(34, 197, 94, 0.3);
+    }
+    .box-na-quadra small {
+      display: block;
+      font-family: var(--font-tech);
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--lime);
+      margin-bottom: 4px;
+    }
+    .box-na-quadra p {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 16.5px;
+      line-height: 1.32;
+      color: #ffffff;
+    }
+
+    /* ================= 4-PART FORMULA + 3 SAMPLE PAGES ================= */
+    .ev-passos {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-bottom: 28px;
+    }
+    .passo-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .passo-num {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--navy);
+      color: var(--lime);
+      border: 2.5px solid var(--green);
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 16px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 14px;
+    }
+    .passo-card h3 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 18px;
+      margin: 0 0 7px;
+      color: var(--ink);
+    }
+    .passo-card p {
+      margin: 0;
+      font-size: 13.8px;
+      line-height: 1.52;
+      color: var(--muted);
+    }
+
+    /* 3 Real A5 Sample Page Cards */
+    .ev-paginas {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .a5-page {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 18px 18px 16px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-direction: column;
+      cursor: zoom-in;
+      transition: transform 0.2s ease, border-color 0.2s ease;
+    }
+    .a5-page:hover {
+      transform: translateY(-4px);
+      border-color: var(--green);
+    }
+    .a5-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-tech);
+      font-size: 12px;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--green);
+      font-weight: 700;
+      margin-bottom: 6px;
+    }
+    .a5-page h4 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 17px;
+      margin: 0 0 10px;
+      color: var(--ink);
+      line-height: 1.2;
+    }
+    .a5-img-wrap {
+      background: #ffffff;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 6px;
+      aspect-ratio: 4 / 3;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+    .a5-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .a5-page p {
+      margin: 0 0 10px;
+      font-size: 13.2px;
+      line-height: 1.5;
+      color: var(--ink-soft);
+      flex: 1;
+    }
+    .a5-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 9px;
+    }
+    .a5-foot span.zoom-hint { color: var(--green); }
+
+    /* ================= 6 MODULES BALANCED GRID (ZERO ORPHAN!) ================= */
+    .ev-blocos {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .bloco-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .bloco-card:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--shadow-md);
+    }
+    .bloco-img {
+      aspect-ratio: 16 / 10;
+      background: #ffffff;
+      border-bottom: 1px solid var(--border);
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 6px;
+    }
+    .bloco-img.cover-full { padding: 0; background: #0d1829; }
+    .bloco-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+    .bloco-img.cover-full img {
+      object-fit: cover;
+      object-position: center 25%;
+    }
+    .bloco-body {
+      padding: 18px 20px 22px;
+      flex: 1;
+    }
+    .bloco-tag {
+      font-family: var(--font-tech);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--green);
+      margin-bottom: 4px;
+    }
+    .bloco-card h3 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 22px;
+      line-height: 1.15;
+      margin: 0 0 12px;
+      color: var(--ink);
+    }
+    .bloco-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      font-size: 13.8px;
+      color: var(--ink-soft);
+    }
+    .bloco-list li {
+      display: flex;
+      gap: 8px;
+      line-height: 1.42;
+    }
+    .bloco-list .num {
+      color: var(--green);
+      font-weight: 800;
+      font-variant-numeric: tabular-nums;
+      flex-shrink: 0;
+    }
+
+    /* Full-Width Bonus + Printable Checklist Banner (Fixes Madeireira gap!) */
+    .bonus-strip {
+      margin-top: 22px;
+      background: var(--surface);
+      border: 1.5px solid rgba(22, 163, 74, 0.35);
+      border-radius: var(--radius-md);
+      padding: 24px 26px;
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr;
+      gap: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .bonus-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .bonus-ico {
+      width: 38px;
+      height: 38px;
+      border-radius: 10px;
+      background: var(--surface-green-tint);
+      color: var(--green);
+      font-size: 18px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      border: 1px solid rgba(22, 163, 74, 0.25);
+    }
+    .bonus-item strong {
+      display: block;
+      font-family: var(--font-display);
+      font-size: 15.5px;
+      color: var(--ink);
+      margin-bottom: 3px;
+    }
+    .bonus-item p {
+      margin: 0;
+      font-size: 13px;
+      line-height: 1.48;
+      color: var(--muted);
+    }
+
+    /* ================= QUALIFICATION (FOR WHO / NOT FOR WHO) ================= */
+    .paraquem-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+    .pq-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 28px 28px;
+      box-shadow: var(--shadow-sm);
+    }
+    .pq-card h3 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 24px;
+      margin: 0 0 18px;
+      color: var(--ink);
+    }
+    .pq-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 15px;
+      color: var(--ink-soft);
+    }
+    .pq-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 11px;
+      line-height: 1.48;
+    }
+    .pq-list .ok { color: var(--green); font-weight: 900; font-size: 16px; flex-shrink: 0; }
+    .pq-list .no { color: var(--red); font-weight: 900; font-size: 16px; flex-shrink: 0; }
+
+    /* ================= AUTHOR SECTION (OUR 3D COACH) ================= */
+    .autor-grid {
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      gap: 38px;
+      align-items: center;
+    }
+    .autor-foto {
+      position: relative;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      aspect-ratio: 4 / 3.4;
+      background: var(--navy);
+      border: 2px solid rgba(22, 163, 74, 0.45);
+      box-shadow: var(--shadow-md);
+    }
+    .autor-foto img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center 19%;
+    }
+    .autor-badge {
+      position: absolute;
+      left: 12px;
+      bottom: 12px;
+      background: rgba(12, 20, 36, 0.9);
+      color: #ffffff;
+      font-family: var(--font-tech);
+      letter-spacing: 0.1em;
+      font-size: 11.5px;
+      font-weight: 700;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      border-radius: 7px;
+      border: 1px solid rgba(34, 197, 94, 0.45);
+    }
+    .autor-texto h2 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: clamp(30px, 3.6vw, 40px);
+      margin: 0 0 14px;
+      color: var(--ink);
+    }
+    .autor-texto p {
+      font-size: 16px;
+      line-height: 1.66;
+      color: var(--ink-soft);
+      margin: 0 0 14px;
+    }
+    .autor-texto a {
+      color: var(--green);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    /* ================= SOCIAL PROOF (NEW UPGRADE) ================= */
+    .provas-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+    .prova-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 22px 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .prova-stars {
+      color: #f59e0b;
+      font-size: 14px;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+    .prova-card blockquote {
+      margin: 0 0 16px;
+      font-size: 14.5px;
+      line-height: 1.56;
+      color: var(--ink-soft);
+    }
+    .prova-who {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .prova-who span {
+      display: block;
+      font-weight: 500;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* ================= PRICING SECTION (#preco) ================= */
+    .preco-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.15fr 1fr;
+      gap: 20px;
+      align-items: stretch;
+    }
+    .preco-card {
+      background: var(--surface);
+      border: 1.5px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 28px 24px 26px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .preco-card.destaque {
+      border: 2.5px solid var(--green);
+      box-shadow: 0 18px 44px rgba(22, 163, 74, 0.16);
+      transform: translateY(-6px);
+    }
+    .preco-ribbon {
+      position: absolute;
+      top: -14px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: var(--green);
+      color: #ffffff;
+      font-family: var(--font-tech);
+      font-size: 12.5px;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      padding: 5px 15px;
+      border-radius: 999px;
+      white-space: nowrap;
+      box-shadow: 0 4px 12px rgba(22, 163, 74, 0.35);
+    }
+    .preco-head {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    .preco-head h3 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 24px;
+      margin: 4px 0 6px;
+      color: var(--ink);
+    }
+    .preco-head p {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin: 0;
+    }
+    .preco-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14px;
+      color: var(--ink-soft);
+      flex: 1;
+    }
+    .preco-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      line-height: 1.42;
+    }
+    .preco-list li.off {
+      color: var(--muted);
+      opacity: 0.65;
+      text-decoration: line-through;
+    }
+    .preco-list .ic-ok { color: var(--green); font-weight: 900; flex-shrink: 0; }
+    .preco-list .ic-no { color: var(--muted); font-weight: 700; flex-shrink: 0; }
+
+    .preco-valor-wrap {
+      text-align: center;
+      margin: 6px 0 18px;
+    }
+    .preco-sub {
+      font-size: 12.5px;
+      color: var(--muted);
+      display: block;
+    }
+    .preco-de {
+      font-size: 13.5px;
+      color: var(--muted);
+      text-decoration: line-through;
+      margin-right: 6px;
+    }
+    .preco-valor {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 46px;
+      line-height: 1.05;
+      letter-spacing: -0.03em;
+      color: var(--ink);
+    }
+    .preco-card.destaque .preco-valor { color: var(--green); }
+    .preco-note {
+      margin-top: 12px;
+      font-size: 12px;
+      color: var(--muted);
+      text-align: center;
+      line-height: 1.45;
+    }
+
+    /* Guarantee Strip */
+    .garantia-box {
+      max-width: 780px;
+      margin: 30px auto 0;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+    .garantia-box img {
+      width: 72px;
+      height: 72px;
+      border-radius: 14px;
+      flex-shrink: 0;
+      border: 1px solid rgba(22, 163, 74, 0.35);
+    }
+    .garantia-box h4 {
+      font-family: var(--font-display);
+      font-weight: 900;
+      font-size: 19px;
+      margin: 0 0 4px;
+      color: var(--ink);
+    }
+    .garantia-box p {
+      margin: 0;
+      font-size: 14px;
+      color: var(--ink-soft);
+      line-height: 1.52;
+    }
+
+    /* ================= FAQ ACCORDION ================= */
+    .faq-in {
+      max-width: 760px;
+      margin: 0 auto;
+    }
+    .faq-list {
+      border-top: 1px solid var(--border);
+    }
+    .faq-list details {
+      border-bottom: 1px solid var(--border);
+      padding: 18px 0;
+    }
+    .faq-list summary {
+      list-style: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 18px;
+      color: var(--ink);
+    }
+    .faq-list summary::-webkit-details-marker { display: none; }
+    .faq-list summary::after {
+      content: "+";
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--green);
+      line-height: 1;
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+    .faq-list details[open] summary::after { content: "−"; }
+    .faq-list details p {
+      margin: 12px 0 2px;
+      font-size: 15px;
+      line-height: 1.64;
+      color: var(--ink-soft);
+      padding-right: 28px;
+    }
+
+    /* ================= FINAL PUNCHLINE CTA ================= */
+    .ev-final {
+      padding: 54px 0 72px;
+      text-align: center;
+    }
+    .ev-final-in {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+    .ev-final .ev-grande {
+      font-size: clamp(26px, 3.6vw, 38px);
+      margin-bottom: 26px !important;
+    }
+    .disclaimer {
+      margin: 18px auto 0;
+      max-width: 580px;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.55;
+    }
+
+    /* ================= SLIM FOOTER ================= */
+    footer.rodape {
+      background: var(--surface);
+      border-top: 1px solid var(--border);
+      padding: 40px 0 28px;
+    }
+    .rodape-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 32px;
+      margin-bottom: 28px;
+    }
+    .rodape-brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+    .rodape-brand img {
+      width: 40px;
+      height: 40px;
+      border-radius: 9px;
+    }
+    .rodape h5 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 14.5px;
+      margin: 0 0 10px;
+      color: var(--ink);
+    }
+    .rodape p, .rodape li {
+      font-size: 13.5px;
+      color: var(--muted);
+      line-height: 1.58;
+    }
+    .rodape ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .rodape a {
+      text-decoration: none;
+      color: var(--muted);
+    }
+    .rodape a:hover { color: var(--green); }
+    .rodape-copy {
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--muted);
+      border-top: 1px solid var(--border);
+      padding-top: 18px;
+    }
+
+    /* ================= LIGHTBOX MODAL FOR SAMPLE PAGES ================= */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: rgba(10, 14, 22, 0.86);
+      backdrop-filter: blur(6px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+    .lightbox.open { display: flex; }
+    .lightbox-card {
+      background: var(--surface);
+      border-radius: 18px;
+      max-width: 860px;
+      width: 100%;
+      padding: 18px;
+      position: relative;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55);
+    }
+    .lightbox-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 12px;
+    }
+    .lightbox-head strong {
+      font-family: var(--font-display);
+      font-size: 18px;
+      color: var(--ink);
+    }
+    .lightbox-close {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      font-size: 20px;
+      cursor: pointer;
+    }
+    .lightbox-card img {
+      width: 100%;
+      max-height: 74vh;
+      object-fit: contain;
+      border-radius: 10px;
+      background: #ffffff;
+    }
+
+    /* ================= STICKY MOBILE CTA BAR ================= */
+    .mobile-sticky {
+      display: none;
+      position: fixed;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      z-index: 90;
+      background: color-mix(in srgb, var(--surface) 96%, transparent);
+      backdrop-filter: blur(10px);
+      border-top: 1px solid var(--border);
+      padding: 10px 16px;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.12);
+    }
+    .mobile-sticky.show { display: flex; }
+    .ms-info { line-height: 1.15; }
+    .ms-info small { display: block; font-size: 11px; color: var(--muted); font-weight: 600; }
+    .ms-info strong { font-family: var(--font-display); font-size: 18px; color: var(--green); }
+
+    /* ================= RESPONSIVE ================= */
+    @media (max-width: 960px) {
+      .nav-links { display: none; }
+      .hero-grid { grid-template-columns: 1fr; gap: 36px; text-align: left; }
+      .book-stage { order: 2; }
+      .spread { grid-template-columns: 1fr; }
+      .spread::after { display: none; }
+      .folha.esq { border-right: none; border-bottom: 1px solid var(--border); }
+      .ev-passos { grid-template-columns: repeat(2, 1fr); }
+      .ev-paginas { grid-template-columns: 1fr; }
+      .ev-blocos { grid-template-columns: repeat(2, 1fr); }
+      .bonus-strip { grid-template-columns: 1fr; }
+      .paraquem-grid { grid-template-columns: 1fr; }
+      .autor-grid { grid-template-columns: 1fr; gap: 24px; }
+      .autor-foto { max-width: 340px; }
+      .provas-grid { grid-template-columns: 1fr; }
+      .preco-grid { grid-template-columns: 1fr; max-width: 500px; margin: 0 auto; }
+      .preco-card.destaque { transform: none; }
+      .rodape-grid { grid-template-columns: 1fr; gap: 22px; }
+    }
+    @media (max-width: 600px) {
+      .topo-in { padding: 10px 16px; }
+      .topo-actions .btn-buy { display: none; }
+      .ev-hero { padding: 34px 0 28px; }
+      .folha { padding: 22px 18px; }
+      .ev-passos { grid-template-columns: 1fr; }
+      .ev-blocos { grid-template-columns: 1fr; }
+      .garantia-box { flex-direction: column; text-align: center; }
+      body { padding-bottom: 72px; }
+    }
+    @media (min-width: 601px) {
+      .mobile-sticky { display: none !important; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ================= HEADER LIMPO (FOCO TOTAL EM CONVERSÃO) ================= -->
+  <header class="topo">
+    <div class="topo-in">
+      <a href="index.html" class="brand" aria-label="Arcanjo Tênis — Voltar para Achados">
+        <img src="assets/marca/logos/logo-monograma-icone.svg" alt="Logo Monograma Arcanjo Tênis" />
+        <div class="brand-text">
+          <span class="brand-name">ARCANJO <span>TÊNIS</span></span>
+          <span class="brand-tag">BIOMECÂNICA · TÁTICA · QUADRA</span>
+        </div>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação da página">
+        <a href="index.html">← Achados ML</a>
+        <a href="#gifs-looping">Animações 3D</a>
+        <a href="#modulos">Os 6 Módulos</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#preco" class="pill-active">Comprar Kit</a>
+      </nav>
+
+      <div class="topo-actions">
+        <button class="tema-btn" id="btnTema" type="button" title="Alternar modo claro / escuro" aria-label="Alternar tema claro e escuro">◐</button>
+        <a href="#preco" class="btn-buy sm">Garantir por R$ 27,90</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="ev">
+
+    <!-- ================= 1. HERO ================= -->
+    <section class="ev-hero" id="topo-ebook">
+      <div class="container">
+        <div class="hero-grid">
+          <div>
+            <div class="kicker">
+              <span class="dots"><i></i><i></i><i></i><i></i></span>
+              O MÉTODO ARCANJO TÊNIS
+            </div>
+            <h1>Pare de improvisar na <em>quadra.</em></h1>
+            <p class="ev-sub">
+              Biomecânica real desenhada em 2D, 200 fichas táticas &amp; drills com passo a passo e planos de aula de 60 minutos — para corrigir seus golpes e organizar seus treinos já no próximo jogo.
+            </p>
+            <ul class="ev-pontos">
+              <li><span><strong>200 fichas táticas &amp; drills</strong> desenhados na quadra, com setas e cones</span></li>
+              <li><span><strong>Olho do Coach + Escada de 4 Degraus</strong> para cada golpe e situação real</span></li>
+              <li><span><strong>2 E-books em PDF Clean A4 &amp; Celular</strong>, prontos para levar na raqueteira</span></li>
+            </ul>
+            <div class="hero-cta-row">
+              <a href="#preco" class="btn-buy">Quero o Kit Arcanjo por R$ 27,90</a>
+              <a href="#gifs-looping" class="btn-ghost-link">↓ Ver o Coach 3D em ação</a>
+            </div>
+            <div class="ev-mini">
+              <span>⚡ PDF no e-mail logo após o pagamento</span>
+              <span>·</span>
+              <span>🛡️ 7 dias de garantia incondicional</span>
+            </div>
+          </div>
+
+          <div class="book-stage">
+            <div class="book-cover" aria-label="Capa do E-book Mestre Arcanjo Tênis">
+              <div class="book-top">
+                <div class="book-crest-row">
+                  <span class="book-eyebrow">ARCANJO TÊNIS · GUIA OFICIAL</span>
+                  <img class="book-crest" src="./assets/img/logo-raquete-alada.png" alt="Logo Raquete Alada Arcanjo Tênis" />
+                </div>
+                <h2 class="book-title">Pare de Improvisar <span>na Quadra</span></h2>
+                <p class="book-sub">Biomecânica 2D, 200 Fichas Táticas, Jogos com Bola Viva &amp; Aulas Prontas de 60 min</p>
+              </div>
+              <div class="book-art">
+                <img src="./assets/img/coach-prancheta.jpg" alt="Protagonista 3D Coach Arcanjo Tênis com prancheta e cones na quadra" />
+                <div class="book-footer-badge">
+                  <img src="./assets/img/logo-bola-alada.png" alt="Bola Alada" />
+                  Coach Miguel · Arcanjo Tênis
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 2. HISTÓRIA DE ABERTURA ================= -->
+    <section class="ev-historia">
+      <div class="container">
+        <div class="historia-in">
+          <p class="ev-cena">
+            Sábado, oito e meia da manhã. Quadra cheia, cesto pronto ou aquecimento batido certinho no meio. Tudo parece fluir — até o ponto começar de verdade e o forehand sair longo, o saque virar “bandeja” ou o treino virar a mesma cesta repetida de sempre.
+          </p>
+          <p>
+            No outro dia você abre dez vídeos soltos na internet: cada um fala uma coisa diferente sobre empunhadura, split-step ou posição de cones. Na hora H, sem um passo a passo visual claro na mão, a cabeça trava e o corpo volta pro vício antigo.
+          </p>
+          <p class="ev-grande">
+            Não era falta de talento. <span>Nunca é falta de talento — é falta de método na quadra.</span>
+          </p>
+          <p>
+            O <strong>Kit Arcanjo Tênis</strong> nasceu direto da rotina real de quadra: traduzir biomecânica verdadeira, posicionamento de cones, jogos com bola viva e aulas completas de 60 minutos em fichas visuais escaneáveis em 5 segundos — no celular ou impressas em A4.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. QUATRO PARTES + 3 AMOSTRAS REAIS ================= -->
+    <section class="ev-secao">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">
+            <span class="dots"><i></i><i></i><i></i><i></i></span>
+            COMO CADA FICHA É MOSTRADA
+          </div>
+          <h2>Quatro partes, sempre na mesma ordem</h2>
+          <p>Você abre no celular à beira da quadra ou na prancheta impressa e entende em 5 segundos — zero textão teórico.</p>
+        </div>
+
+        <div class="ev-passos">
+          <article class="passo-card">
+            <span class="passo-num">1</span>
+            <h3>Setup visual na quadra</h3>
+            <p>Posição exata de cones, zonas de alvo, pés e trajetória da bola ilustrados com o Coach Arcanjo 3D.</p>
+          </article>
+          <article class="passo-card">
+            <span class="passo-num">2</span>
+            <h3>Biomecânica real</h3>
+            <p>Empunhadura correta (Continental no saque/voleio, zero “bandeja”), contato à frente e equilíbrio.</p>
+          </article>
+          <article class="passo-card">
+            <span class="passo-num">3</span>
+            <h3>Olho do Coach</h3>
+            <p>O erro raiz mais comum + uma frase direta de comando para corrigir na mesma hora.</p>
+          </article>
+          <article class="passo-card">
+            <span class="passo-num">4</span>
+            <h3>Escada de 4 Degraus</h3>
+            <p>Progressão de execução limpa até pressão de jogo — serve do iniciante D+ até o Nível A.</p>
+          </article>
+        </div>
+
+              </div>
+    </section>
+
+    <!-- ================= 4B. GIFS ANIMADOS EM LOOPING (COACH ARCANJO OFICIAL) ================= -->
+    <section class="ev-secao" id="gifs-looping" style="padding:56px 0;border-top:1px solid var(--border);border-bottom:1px solid var(--border);background:var(--bg-alt);">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">
+            <span class="dots"><i></i><i></i><i></i><i></i></span>
+            PERSONAGEM OFICIAL EM MOVIMENTO CONTÍNUO
+          </div>
+          <h2>Textos, pranchas 3D e <em>GIFs em looping no final</em></h2>
+          <p>Além dos 2 E-books em PDF Clean A4 com a identidade oficial Arcanjo Tênis, a versão digital traz o <strong>Coach Arcanjo animado em looping</strong> demonstrando saque, forehand 3D, Drill dos Dois Cones e footwork:</p>
+        </div>
+
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin-top:22px;">
+          <div style="background:var(--surface);border:1.5px solid rgba(34,197,94,0.4);border-radius:16px;overflow:hidden;">
+            <img src="assets/gifs/coach-saque-loop.gif" alt="GIF em looping Coach Arcanjo Saque Troféu e Pronação" style="width:100%;aspect-ratio:4/3.8;object-fit:contain;background:#060b09;border-bottom:1px solid var(--border);" loading="lazy" />
+            <div style="padding:14px 16px;">
+              <div style="font-size:11px;font-weight:800;color:var(--green-bright);letter-spacing:1px;text-transform:uppercase;">↻ LOOPING • COMO SACAR</div>
+              <h3 style="margin:4px 0 6px;font-size:16px;font-weight:800;">Saque Troféu + Pronação</h3>
+              <p style="margin:0;font-size:13px;color:var(--muted);">Toss limpo, empunhadura Continental e pronação no contato alto (zero bandeja).</p>
+            </div>
+          </div>
+
+          <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+            <img src="assets/gifs/coach-forehand-loop.gif" alt="GIF em looping Forehand 3D 4 Fases Coach Arcanjo" style="width:100%;aspect-ratio:4/3.8;object-fit:contain;background:#060b09;border-bottom:1px solid var(--border);" loading="lazy" />
+            <div style="padding:14px 16px;">
+              <div style="font-size:11px;font-weight:800;color:var(--green-bright);letter-spacing:1px;text-transform:uppercase;">↻ LOOPING 3D • FICHA #018</div>
+              <h3 style="margin:4px 0 6px;font-size:16px;font-weight:800;">Forehand em 4 Fases</h3>
+              <p style="margin:0;font-size:13px;color:var(--muted);">Unit Turn → Racket Drop → Contato à frente → Terminação alta.</p>
+            </div>
+          </div>
+
+          <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+            <img src="assets/gifs/coach-dois-cones-loop.gif" alt="GIF em looping Drill dos Dois Cones Ficha 036" style="width:100%;aspect-ratio:4/3.8;object-fit:contain;background:#060b09;border-bottom:1px solid var(--border);" loading="lazy" />
+            <div style="padding:14px 16px;">
+              <div style="font-size:11px;font-weight:800;color:var(--green-bright);letter-spacing:1px;text-transform:uppercase;">↻ LOOPING TÁTICO • #036</div>
+              <h3 style="margin:4px 0 6px;font-size:16px;font-weight:800;">Drill dos Dois Cones</h3>
+              <p style="margin:0;font-size:13px;color:var(--muted);">Contorne o Cone A pela frente no FH e corte o corredor (A ↔ B) no BH.</p>
+            </div>
+          </div>
+
+          <div style="background:var(--surface);border:1px solid var(--border);border-radius:16px;overflow:hidden;">
+            <img src="assets/gifs/coach-footwork-loop.gif" alt="GIF em looping Split-Step e Drop Step Coach Arcanjo" style="width:100%;aspect-ratio:4/3.8;object-fit:contain;background:#060b09;border-bottom:1px solid var(--border);" loading="lazy" />
+            <div style="padding:14px 16px;">
+              <div style="font-size:11px;font-weight:800;color:var(--green-bright);letter-spacing:1px;text-transform:uppercase;">↻ LOOPING FOOTWORK • #049</div>
+              <h3 style="margin:4px 0 6px;font-size:16px;font-weight:800;">Split-Step &amp; Drop Step</h3>
+              <p style="margin:0;font-size:13px;color:var(--muted);">Pouso silencioso na ponta dos pés e abertura lateral correta no smash.</p>
+            </div>
+          </div>
+        </div>
+
+        <div style="margin-top:22px;display:flex;flex-wrap:wrap;gap:12px;justify-content:center;">
+          <a href="#preco" class="btn-buy sm">Quero Garantir o Kit Completo →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. SUMÁRIO — 6 MÓDULOS EQUILIBRADOS (3×2) ================= -->
+    <section class="ev-secao" id="modulos">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">
+            <span class="dots"><i></i><i></i><i></i><i></i></span>
+            O SUMÁRIO COMPLETO
+          </div>
+          <h2>Os 6 módulos e as 200 fichas</h2>
+          <p>Organizado por situação real de quadra — sem blocos soltos e pronto para montar treinos individuais ou clínicas em 2 minutos.</p>
+        </div>
+
+        <div class="ev-blocos">
+          <!-- Módulo 1 -->
+          <article class="bloco-card">
+            <div class="bloco-img">
+              <img src="assets/marca/guias/prancha-3d-forehand.jpg" alt="Módulo 1 Controle e Regularidade" />
+            </div>
+            <div class="bloco-body">
+              <div class="bloco-tag">MÓDULO 01 · FICHAS #001 A #035</div>
+              <h3>Controle &amp; Regularidade</h3>
+              <ul class="bloco-list">
+                <li><span class="num">01.</span><span>Aquecimento progressivo e mini-tênis</span></li>
+                <li><span class="num">02.</span><span>Forehand em 4 fases + contato à frente</span></li>
+                <li><span class="num">03.</span><span>Janela de altura acima da rede e topspin</span></li>
+                <li><span class="num">04.</span><span>Profundidade em 3 zonas e metas de 20 bolas</span></li>
+                <li><span class="num">05.</span><span>Consistência em movimento e meia-quadra</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Módulo 2 -->
+          <article class="bloco-card">
+            <div class="bloco-img">
+              <img src="assets/marca/guias/prancha-3d-footwork.jpg" alt="Módulo 2 Movimentação e Footwork" />
+            </div>
+            <div class="bloco-body">
+              <div class="bloco-tag">MÓDULO 02 · FICHAS #036 A #075</div>
+              <h3>Movimentação &amp; Cones</h3>
+              <ul class="bloco-list">
+                <li><span class="num">06.</span><span>Sistema de Cones (Drill dos Dois Cones)</span></li>
+                <li><span class="num">07.</span><span>Split-step cronometrado + Drop Step</span></li>
+                <li><span class="num">08.</span><span>Passo cruzado (crossover) e recuperação</span></li>
+                <li><span class="num">09.</span><span>Abertura de espaço (inside-out / inside-in)</span></li>
+                <li><span class="num">10.</span><span>Leitura de bola curta vs. recuo diagonal</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Módulo 3 -->
+          <article class="bloco-card">
+            <div class="bloco-img">
+              <img src="./assets/img/ilust-semaforo.jpg" alt="Módulo 3 Construção de Pontos e Tática" />
+            </div>
+            <div class="bloco-body">
+              <div class="bloco-tag">MÓDULO 03 · FICHAS #076 A #110</div>
+              <h3>Construção &amp; Tática</h3>
+              <ul class="bloco-list">
+                <li><span class="num">11.</span><span>Semáforo Tático (Vermelho, Amarelo, Verde)</span></li>
+                <li><span class="num">12.</span><span>Recuperação na Bissetriz (fim do “volta pro meio”)</span></li>
+                <li><span class="num">13.</span><span>Regra do 2x1: duas cruzadas + paralela</span></li>
+                <li><span class="num">14.</span><span>Slice baixo para quebrar ritmo do adversário</span></li>
+                <li><span class="num">15.</span><span>Geometria de duplas e poach na rede</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Módulo 4 -->
+          <article class="bloco-card">
+            <div class="bloco-img">
+              <img src="assets/marca/guias/prancha-3d-saque.jpg" alt="Módulo 4 Saque e Devolução" />
+            </div>
+            <div class="bloco-body">
+              <div class="bloco-tag">MÓDULO 04 · FICHAS #111 A #140</div>
+              <h3>Saque &amp; Devolução</h3>
+              <ul class="bloco-list">
+                <li><span class="num">16.</span><span>Empunhadura Continental e fim da “bandeja”</span></li>
+                <li><span class="num">17.</span><span>Posição Troféu + pronação no ponto alto</span></li>
+                <li><span class="num">18.</span><span>3 alvos de saque (T, Corpo e Aberto)</span></li>
+                <li><span class="num">19.</span><span>Padrão Saque + 1ª Bola (1-2 vencedor)</span></li>
+                <li><span class="num">20.</span><span>Bloqueio compacto e ataque no 2º saque</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Módulo 5 -->
+          <article class="bloco-card">
+            <div class="bloco-img">
+              <img src="./assets/img/ilust-zonas.jpg" alt="Módulo 5 Ataque Transição e Rede" />
+            </div>
+            <div class="bloco-body">
+              <div class="bloco-tag">MÓDULO 05 · FICHAS #141 A #170</div>
+              <h3>Ataque, Transição &amp; Rede</h3>
+              <ul class="bloco-list">
+                <li><span class="num">21.</span><span>Leitura de bola curta e zona de approach</span></li>
+                <li><span class="num">22.</span><span>Approach profundo sem dar ângulo de passada</span></li>
+                <li><span class="num">23.</span><span>Split-step de transição + 1º voleio firme</span></li>
+                <li><span class="num">24.</span><span>Voleio baixo abaixo da fita e reflexo rápido</span></li>
+                <li><span class="num">25.</span><span>Smash com drop step lateral e cobertura de lob</span></li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Módulo 6 -->
+          <article class="bloco-card">
+            <div class="bloco-img cover-full">
+              <img src="./assets/img/coach-forehand-costas.jpg" alt="Módulo 6 Defesa Jogos Bola Viva e Aulas de 60 Minutos" />
+            </div>
+            <div class="bloco-body">
+              <div class="bloco-tag">MÓDULO 06 · #171–#200 + E-BOOK 02</div>
+              <h3>Defesa, Bola Viva &amp; Aulas</h3>
+              <ul class="bloco-list">
+                <li><span class="num">26.</span><span>Bola alta de reset e saída de canto extremo</span></li>
+                <li><span class="num">27.</span><span>Passada em 2 tempos e contra-ataque</span></li>
+                <li><span class="num">28.</span><span>5 Jogos Reais com Bola Viva (sem fila parada)</span></li>
+                <li><span class="num">29.</span><span>6 Planos de Aula Prontos de 60 min (D+ ao A)</span></li>
+                <li><span class="num">30.</span><span>Protocolo de Mobilidade, Força &amp; Alongamento</span></li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Faixa de Bônus & Checklist Imprimível em destaque (melhoria sobre referência) -->
+        <div class="bonus-strip">
+          <div class="bonus-item">
+            <span class="bonus-ico">📋</span>
+            <div>
+              <strong>Bônus 1 · Guia de Quadra &amp; Checklist</strong>
+              <p>Escada de 4 Degraus + 4 Modos Fixos + checklist de bolso pronto para imprimir e levar na raqueteira.</p>
+            </div>
+          </div>
+          <div class="bonus-item">
+            <span class="bonus-ico">⏱️</span>
+            <div>
+              <strong>Bônus 2 · 6 Aulas Prontas de 60 min</strong>
+              <p>Roteiros fechados (aquecimento, progressão, bola viva e fechamento) do D+ ao Nível A.</p>
+            </div>
+          </div>
+          <div class="bonus-item">
+            <span class="bonus-ico">🧘</span>
+            <div>
+              <strong>Bônus 3 · Mobilidade &amp; Prevenção</strong>
+              <p>Rotina prática de aquecimento articular, fortalecimento de ombro/core e alongamento pós-jogo.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. PARA QUEM É / NÃO É ================= -->
+    <section class="ev-secao" id="para-quem">
+      <div class="container">
+        <div class="paraquem-grid">
+          <div class="pq-card">
+            <h3>É para você se…</h3>
+            <ul class="pq-list">
+              <li><span class="ok">✓</span><span>joga 1 a 3 vezes por semana (do D+ ao Nível A) e quer parar de entregar pontos bobos;</span></li>
+              <li><span class="ok">✓</span><span>dá aulas ou auxilia em clubes/academias e quer eliminar o improviso na hora de montar treinos;</span></li>
+              <li><span class="ok">✓</span><span>bate bem no aquecimento, mas trava ou perde a mecânica quando começa o jogo;</span></li>
+              <li><span class="ok">✓</span><span>quer corrigir saque, forehand, footwork e tática com ilustrações limpas e diretas;</span></li>
+              <li><span class="ok">✓</span><span>prefere material prático para abrir no celular ou imprimir em A4 sem gastar tinta.</span></li>
+            </ul>
+          </div>
+
+          <div class="pq-card">
+            <h3>Não é para você se…</h3>
+            <ul class="pq-list">
+              <li><span class="no">✕</span><span>procura fórmula mágica para virar tenista profissional em 7 dias sem pisar na quadra;</span></li>
+              <li><span class="no">✕</span><span>prefere 400 páginas de teoria acadêmica pesada em vez de drills aplicáveis hoje;</span></li>
+              <li><span class="no">✕</span><span>quer promessa milagrosa de título sem treinar os fundamentos básicos com consistência.</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. QUEM ESCREVE (NOSSO PROTAGONISTA 3D) ================= -->
+    <section class="ev-secao">
+      <div class="container">
+        <div class="autor-grid">
+          <div class="autor-foto">
+            <img src="./assets/img/coach-saque.jpg" alt="Coach Miguel Arcanjo — Protagonista 3D oficial Arcanjo Tênis" />
+            <span class="autor-badge">COACH MIGUEL · ARCANJO TÊNIS</span>
+          </div>
+
+          <div class="autor-texto">
+            <div class="kicker">
+              <span class="dots"><i></i><i></i><i></i><i></i></span>
+              QUEM ESCREVE
+            </div>
+            <h2>Coach Miguel · Arcanjo Tênis</h2>
+            <p>
+              O projeto <strong>Arcanjo Tênis</strong> nasceu dentro da quadra — corrigindo alunos do iniciante ao avançado e vendo na prática os mesmos 5 erros travarem a evolução de 90% dos tenistas: preparação atrasada, saque “bandeja”, recuperação fora da bissetriz e treino sem progressão.
+            </p>
+            <p>
+              Em vez de empilhar teoria difícil, organizei toda a metodologia em fichas visuais limpas, com o comando exato do <strong>“Olho do Coach”</strong> e a <strong>Escada de 4 Degraus</strong> — tanto para o jogador treinar certo quanto para o professor dar aulas estruturadas com autoridade.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 8. PROVA SOCIAL (MELHORIA SOBRE REFERÊNCIA) ================= -->
+    <section class="ev-secao">
+      <div class="container">
+        <div class="sec-head">
+          <div class="kicker">
+            <span class="dots"><i></i><i></i><i></i><i></i></span>
+            NA PRÁTICA EM QUADRA
+          </div>
+          <h2>O que muda logo na primeira semana</h2>
+        </div>
+
+        <div class="provas-grid">
+          <article class="prova-card">
+            <div>
+              <div class="prova-stars">★★★★★</div>
+              <blockquote>“Imprimi 20 fichas no formato A4 Clean e plastifiquei na minha pasta de quadra. Monto aula de turma mista em 2 minutos sem ficar repetindo cesta parada.”</blockquote>
+            </div>
+            <div class="prova-who">Rafael M.<span>Professor de tênis em clube · SP</span></div>
+          </article>
+
+          <article class="prova-card">
+            <div>
+              <div class="prova-stars">★★★★★</div>
+              <blockquote>“Só a prancha do saque Continental + Drill dos Dois Cones já pagou o kit inteiro. Em duas semanas parei de dar dupla falta boba no 30-40.”</blockquote>
+            </div>
+            <div class="prova-who">Lucas T.<span>Tenista amador Classe C · MG</span></div>
+          </article>
+
+          <article class="prova-card">
+            <div>
+              <div class="prova-stars">★★★★★</div>
+              <blockquote>“O jeito visual com setas e a frase curta do Olho do Coach facilita demais. Eu abro a ficha no celular 5 minutos antes do jogo e já entro focado.”</blockquote>
+            </div>
+            <div class="prova-who">Bruno S.<span>Jogador de fim de semana &amp; duplas · PR</span></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 9. PLANOS E PREÇO (BOTÕES VERDES 3D) ================= -->
+    <section class="ev-secao" id="preco">
+      <div class="container">
+        <div class="sec-head" style="text-align:center;">
+          <div class="kicker" style="justify-content:center;">
+            <span class="dots"><i></i><i></i><i></i><i></i></span>
+            ESCOLHA SEU ACESSO
+          </div>
+          <h2>Comece a evoluir já no próximo treino</h2>
+          <p style="margin:0 auto;">Pagamento único, sem mensalidade. Liberação automática no e-mail via Pix ou Cartão.</p>
+        </div>
+
+        <div class="preco-grid">
+          <!-- PLANO BÁSICO -->
+          <div class="preco-card">
+            <div class="preco-head">
+              <div class="kicker" style="margin-bottom:4px;">ESSENCIAL</div>
+              <h3>Plano Básico</h3>
+              <p>Para conhecer a base biomecânica</p>
+            </div>
+            <ul class="preco-list">
+              <li><span class="ic-ok">✓</span><span><strong>E-book 01:</strong> Biomecânica 2D, Fichas Táticas &amp; 5 Jogos Bola Viva</span></li>
+              <li><span class="ic-ok">✓</span><span>PDF pronto para celular + A4 Clean</span></li>
+              <li><span class="ic-ok">✓</span><span>Acesso imediato no e-mail</span></li>
+              <li class="off"><span class="ic-no">✕</span><span>E-book 02: 6 Planos de Aula 60 min + Mobilidade</span></li>
+              <li class="off"><span class="ic-no">✕</span><span>Guia de Quadra + Checklist Imprimível</span></li>
+              <li class="off"><span class="ic-no">✕</span><span>Pacote de 10–15 Vídeos 3D de Drills</span></li>
+            </ul>
+            <div class="preco-valor-wrap">
+              <span class="preco-sub">pagamento único</span>
+              <div class="preco-valor">R$ 14,90</div>
+            </div>
+            <a href="#checkout-basico" data-checkout="basico" class="btn-buy outline-green full">Quero o Básico</a>
+            <p class="preco-note">7 dias de garantia incondicional</p>
+          </div>
+
+          <!-- PLANO PREMIUM (MAIS ESCOLHIDO) -->
+          <div class="preco-card destaque">
+            <span class="preco-ribbon">★ MAIS ESCOLHIDO</span>
+            <div class="preco-head">
+              <div class="kicker" style="margin-bottom:4px;justify-content:center;">
+                <span class="dots"><i></i><i></i><i></i><i></i></span>
+                KIT COMPLETO EM PDF
+              </div>
+              <h3>Plano Premium</h3>
+              <p>Os 2 E-books + Todos os Bônus Escritos</p>
+            </div>
+            <ul class="preco-list">
+              <li><span class="ic-ok">✓</span><span><strong>E-book 01 Completo:</strong> Biomecânica 2D, Fichas &amp; Jogos Bola Viva</span></li>
+              <li><span class="ic-ok">✓</span><span><strong>E-book 02 Completo:</strong> Guia de Professores, 6 Aulas 60 min (D+ ao A) &amp; Mobilidade</span></li>
+              <li><span class="ic-ok">✓</span><span><strong>Bônus 1:</strong> Guia de Quadra (Escada 4 Degraus + 4 Modos Fixos)</span></li>
+              <li><span class="ic-ok">✓</span><span><strong>Bônus 2:</strong> Índice Mestre das 200 Fichas + Checklist de Bolso</span></li>
+              <li><span class="ic-ok">✓</span><span>Versão Celular + Grade A4 Clean (não gasta tinta)</span></li>
+              <li><span class="ic-ok">✓</span><span>Acesso vitalício + atualizações do Volume 1</span></li>
+            </ul>
+            <div class="preco-valor-wrap">
+              <span class="preco-sub"><span class="preco-de">R$ 83,00</span> pagamento único</span>
+              <div class="preco-valor">R$ 27,90</div>
+            </div>
+            <a href="#checkout-premium" data-checkout="premium" class="btn-buy full">Quero o Kit Premium</a>
+            <p class="preco-note"><strong>7 dias de garantia.</strong> Leu e não gostou? Peça o reembolso na plataforma sem precisar explicar.</p>
+          </div>
+
+          <!-- COMBO VIP COMPLETO -->
+          <div class="preco-card">
+            <div class="preco-head">
+              <div class="kicker clay" style="margin-bottom:4px;justify-content:center;">COM VÍDEOS 3D</div>
+              <h3>Combo VIP 3D</h3>
+              <p>Tudo em PDF + Pacote de Vídeos 3D</p>
+            </div>
+            <ul class="preco-list">
+              <li><span class="ic-ok">✓</span><span><strong>Tudo do Plano Premium</strong> (E-book 01 + E-book 02 + 3 Bônus)</span></li>
+              <li><span class="ic-ok">✓</span><span><strong>Pacote 10–15 Vídeos 3D (9:16):</strong> Protagonista 3D + quadra animada passo a passo</span></li>
+              <li><span class="ic-ok">✓</span><span>Demonstrações visuais de Forehand, Saque Troféu, Cones &amp; Footwork</span></li>
+              <li><span class="ic-ok">✓</span><span>Ideal para mostrar o movimento pro aluno antes de soltar a cesta</span></li>
+              <li><span class="ic-ok">✓</span><span>Acesso vitalício + 7 dias de garantia</span></li>
+            </ul>
+            <div class="preco-valor-wrap">
+              <span class="preco-sub"><span class="preco-de">R$ 147,90</span> pagamento único</span>
+              <div class="preco-valor">R$ 87,90</div>
+            </div>
+            <a href="#checkout-vip" data-checkout="vip" class="btn-buy full">Quero o Combo VIP 3D</a>
+            <p class="preco-note">Disponível também como Order Bump por R$ 47,90 no checkout</p>
+          </div>
+        </div>
+
+        <!-- Selo de Garantia com nossa logo -->
+        <div class="garantia-box">
+          <img src="./assets/img/logo-selo.png" alt="Selo Oficial de Garantia Arcanjo Tênis" />
+          <div>
+            <h4>Garantia incondicional de 7 dias na quadra</h4>
+            <p>Baixe os PDFs, teste as fichas no seu próximo treino ou aula. Se achar que o material não te ajudou a jogar ou ensinar melhor, peça o reembolso em 1 clique direto na plataforma (Hotmart / Kiwify / Cakto) e devolvemos 100% do valor.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 10. FAQ ================= -->
+    <section class="ev-secao" id="duvidas">
+      <div class="container">
+        <div class="faq-in">
+          <div class="sec-head">
+            <div class="kicker">
+              <span class="dots"><i></i><i></i><i></i><i></i></span>
+              PERGUNTAS
+            </div>
+            <h2>Antes de comprar</h2>
+          </div>
+
+          <div class="faq-list">
+            <details>
+              <summary>Serve tanto para quem joga quanto para professores de tênis?</summary>
+              <p>Sim. Cada ficha traz o passo a passo visual limpo para o jogador aplicar no treino e o bloco “Olho do Coach” + Escada de 4 Degraus (`-` facilitar / `+` dificultar) para o professor conduzir aulas individuais ou clínicas de 4+ alunos sem improviso.</p>
+            </details>
+
+            <details>
+              <summary>Consigo ler no celular à beira da quadra e também imprimir?</summary>
+              <p>Sim! O material foi diagramado no padrão Clean A4 — fundo limpo, letras grandes e setas bem contrastadas. Fica leve para abrir no celular antes do treino e econômico para imprimir e plastificar sem gastar cartucho preto.</p>
+            </details>
+
+            <details>
+              <summary>Funciona para quem está começando (D+) ou já joga torneios (B/A)?</summary>
+              <p>Funciona para todos esses níveis porque cada drill vem com a Escada de Progressão em 4 Degraus: você começa na Execução Limpa (Degrau 1) e sobe até Pressão e Tempo (Degrau 4) conforme ganha consistência.</p>
+            </details>
+
+            <details>
+              <summary>Como e quando eu recebo o acesso?</summary>
+              <p>Imediatamente após a aprovação do Pix ou cartão de crédito. Você recebe o link de acesso e download direto no e-mail cadastrado na compra (Hotmart, Kiwify ou Cakto).</p>
+            </details>
+
+            <details>
+              <summary>E se eu comprar e não gostar?</summary>
+              <p>Você tem 7 dias corridos de garantia total. Basta solicitar o reembolso pela própria plataforma de pagamento e o estorno é integral, sem burocracia nem perguntas constrangedoras.</p>
+            </details>
+
+            <details>
+              <summary>Tem alguma oferta extra opcional na tela de pagamento?</summary>
+              <p>Para ser 100% transparente: no checkout do Plano Básico ou Premium, você verá a opção (totalmente opcional) de adicionar o Pacote de 10 a 15 Vídeos 3D de Drills &amp; Movimentação com desconto exclusivo de Order Bump por R$ 47,90. Se não quiser, basta deixar desmarcado e finalizar normalmente.</p>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 11. FECHAMENTO FINAL ================= -->
+    <section class="ev-final">
+      <div class="container">
+        <div class="ev-final-in">
+          <p class="ev-grande">
+            A raquete nova esconde o erro por duas semanas. <span>O método certo corrige o golpe de uma vez.</span>
+          </p>
+          <a href="#preco" class="btn-buy">Quero o Kit Arcanjo por R$ 27,90</a>
+          <p class="disclaimer">
+            Material educacional e técnico de treinamento em quadra. Em caso de dores articulares ou lesões prévias, consulte um médico do esporte ou fisioterapeuta antes de realizar treinos de alta intensidade.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= RODAPÉ LIMPO ================= -->
+  <footer class="rodape">
+    <div class="container">
+      <div class="rodape-grid">
+        <div>
+          <div class="rodape-brand">
+            <img src="./assets/img/logo-bola-alada.png" alt="Logo Bola Alada Arcanjo Tênis" />
+            <div>
+              <strong style="font-family:var(--font-display);font-size:16px;color:var(--ink);">ARCANJO <span style="color:var(--green);">TÊNIS</span></strong>
+              <div style="font-size:11px;color:var(--muted);letter-spacing:0.1em;text-transform:uppercase;">Biomecânica · Drills · Quadra</div>
+            </div>
+          </div>
+          <p>Metodologia visual de tênis criada para jogadores e professores que buscam biomecânica real, drills claros e evolução consistente em quadra.</p>
+        </div>
+
+        <div>
+          <h5>Navegação</h5>
+          <ul>
+            <li><a href="#amostra">Ficha interativa por dentro</a></li>
+            <li><a href="#modulos">Os 6 Módulos (200 Fichas)</a></li>
+            <li><a href="#para-quem">Para quem é o Kit</a></li>
+            <li><a href="#preco">Planos e Preços</a></li>
+            <li><a href="#duvidas">Perguntas frequentes</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h5>Garantia &amp; Suporte</h5>
+          <p>Entrega digital imediata em PDF (Celular + A4 Clean). Pagamento 100% protegido com garantia de 7 dias via Hotmart, Kiwify ou Cakto.</p>
+        </div>
+      </div>
+
+      <div class="rodape-copy">
+        © 2026 Arcanjo Tênis — Todos os direitos reservados.
+      </div>
+    </div>
+  </footer>
+
+  <!-- ================= LIGHTBOX MODAL ================= -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada da ficha">
+    <div class="lightbox-card">
+      <div class="lightbox-head">
+        <strong id="lbTitle">Amostra Arcanjo Tênis</strong>
+        <button class="lightbox-close" id="lbClose" type="button" aria-label="Fechar ampliação">✕</button>
+      </div>
+      <img id="lbImg" src="" alt="Amostra ampliada" />
+    </div>
+  </div>
+
+  <!-- ================= BARRA FIXA MOBILE ================= -->
+  <div class="mobile-sticky" id="mobileSticky">
+    <div class="ms-info">
+      <small>Kit Premium · 2 E-books + Bônus</small>
+      <strong>R$ 27,90</strong>
+    </div>
+    <a href="#preco" class="btn-buy sm">Quero o Kit</a>
+  </div>
+
+  <script>
+    /* =====================================================================
+       CONFIGURAÇÃO RÁPIDA DE LINKS DE CHECKOUT (HOTMART / KIWIFY / CAKTO)
+       Basta colar seus links reais abaixo quando publicar o produto!
+       ===================================================================== */
+    const CHECKOUT_LINKS = {
+      basico:  "#preco", // Ex: "https://pay.kiwify.com.br/SEU-LINK-BASICO"
+      premium: "#preco", // Ex: "https://pay.kiwify.com.br/SEU-LINK-PREMIUM"
+      vip:     "#preco"  // Ex: "https://pay.kiwify.com.br/SEU-LINK-VIP"
+    };
+
+    document.querySelectorAll('[data-checkout]').forEach((btn) => {
+      const key = btn.getAttribute('data-checkout');
+      const url = CHECKOUT_LINKS[key];
+      if (url && !url.startsWith('#')) {
+        btn.setAttribute('href', url);
+        btn.setAttribute('target', '_blank');
+        btn.setAttribute('rel', 'noopener noreferrer');
+      }
+    });
+
+    /* ================= LIGHT / DARK THEME TOGGLE ================= */
+    const htmlEl = document.documentElement;
+    const savedTheme = localStorage.getItem('arcanjo_theme');
+    if (savedTheme === 'dark' || savedTheme === 'light') {
+      htmlEl.setAttribute('data-theme', savedTheme);
+    }
+    document.getElementById('btnTema').addEventListener('click', () => {
+      const next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      htmlEl.setAttribute('data-theme', next);
+      localStorage.setItem('arcanjo_theme', next);
+    });
+
+    /* ================= INTERACTIVE COURT SPREAD (#amostra) ================= */
+    const STEP_TEXTS = {
+      "1": "1 · Split-step no corredor A–B na hora exata do contato adversário",
+      "2": "2 · Forehand à frente do corpo — peso entrando na bola, sem cair para trás",
+      "3": "3 · Recuperação obrigatória pela frente do Cone A (ganha espaço na quadra)",
+      "4": "4 · Backhand firme e corte limpo pelo corredor A–B de volta à bissetriz"
+    };
+
+    const markers = document.querySelectorAll('.court-marker');
+    const legendItems = document.querySelectorAll('.legenda-item');
+    const dicaTexto = document.getElementById('dicaTexto');
+
+    function activateStep(step) {
+      dicaTexto.textContent = STEP_TEXTS[step] || STEP_TEXTS["1"];
+
+      markers.forEach((m) => {
+        const isOn = m.getAttribute('data-step') === step;
+        m.classList.toggle('active', isOn);
+        const circle = m.querySelector('.m-circle');
+        const txt = m.querySelector('text');
+        const ring = m.querySelector('.m-ring');
+        if (isOn) {
+          circle.setAttribute('fill', '#16a34a');
+          circle.setAttribute('stroke', '#ffffff');
+          txt.setAttribute('fill', '#ffffff');
+          ring.setAttribute('opacity', '1');
+        } else {
+          circle.setAttribute('fill', '#16110d');
+          circle.setAttribute('stroke', '#c8e636');
+          txt.setAttribute('fill', '#c8e636');
+          ring.setAttribute('opacity', '0');
+        }
+      });
+
+      legendItems.forEach((li) => {
+        li.classList.toggle('active', li.getAttribute('data-step') === step);
+      });
+    }
+
+    markers.forEach((m) => {
+      m.addEventListener('click', () => activateStep(m.getAttribute('data-step')));
+      m.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') {
+          e.preventDefault();
+          activateStep(m.getAttribute('data-step'));
+        }
+      });
+    });
+    legendItems.forEach((li) => {
+      li.addEventListener('click', () => activateStep(li.getAttribute('data-step')));
+    });
+
+    /* ================= LIGHTBOX FOR 3 SAMPLE A5 PAGES ================= */
+    const lb = document.getElementById('lightbox');
+    const lbImg = document.getElementById('lbImg');
+    const lbTitle = document.getElementById('lbTitle');
+
+    document.querySelectorAll('.a5-page').forEach((card) => {
+      card.addEventListener('click', () => {
+        lbImg.src = card.getAttribute('data-zoom-src');
+        lbTitle.textContent = card.getAttribute('data-zoom-title');
+        lb.classList.add('open');
+      });
+    });
+    document.getElementById('lbClose').addEventListener('click', () => lb.classList.remove('open'));
+    lb.addEventListener('click', (e) => { if (e.target === lb) lb.classList.remove('open'); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') lb.classList.remove('open'); });
+
+    /* ================= STICKY MOBILE BAR ON SCROLL ================= */
+    const mobileBar = document.getElementById('mobileSticky');
+    const heroSec = document.getElementById('topo-ebook');
+    const precoSec = document.getElementById('preco');
+
+    window.addEventListener('scroll', () => {
+      const heroBottom = heroSec.getBoundingClientRect().bottom;
+      const precoRect = precoSec.getBoundingClientRect();
+      const inPricing = precoRect.top < window.innerHeight * 0.75 && precoRect.bottom > 120;
+      if (heroBottom < 0 && !inPricing) {
+        mobileBar.classList.add('show');
+      } else {
+        mobileBar.classList.remove('show');
+      }
+    }, { passive: true });
+  </script>
+</body>
+</html>

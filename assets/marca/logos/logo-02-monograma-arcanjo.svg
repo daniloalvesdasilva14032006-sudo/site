@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="100%" stop-color="#141e30"/>
+    </linearGradient>
+    <linearGradient id="green2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="800" rx="56" fill="url(#bg2)"/>
+
+  <!-- Monograma A + Asas Minimalista (Estilo Marca Esportiva Pro) -->
+  <g transform="translate(0, -10)">
+    <!-- Asas geométricas em V formando o A -->
+    <polygon points="400,130 220,460 282,460 400,235 518,460 580,460" fill="#ffffff"/>
+    <!-- Barra interna dinâmica em verde (formato de asa/trajetória) -->
+    <path d="M275 395 C355 345, 455 345, 575 300 C515 358, 430 398, 295 426 Z" fill="url(#green2)"/>
+    <!-- Corte de asa superior esquerda -->
+    <polygon points="315,270 165,205 205,258 302,296" fill="#ffffff" opacity="0.9"/>
+    <polygon points="292,315 190,280 220,322 282,340" fill="url(#green2)" opacity="0.85"/>
+    <!-- Corte de asa superior direita -->
+    <polygon points="485,270 635,205 595,258 498,296" fill="#ffffff" opacity="0.9"/>
+    <polygon points="508,315 610,280 580,322 518,340" fill="url(#green2)" opacity="0.85"/>
+    <!-- Bola de tênis no ápice -->
+    <circle cx="400" cy="96" r="22" fill="url(#green2)"/>
+    <path d="M385 84 C394 93, 394 99, 385 108 M415 84 C406 93, 406 99, 415 108" fill="none" stroke="#090d16" stroke-width="3" stroke-linecap="round"/>
+  </g>
+
+  <!-- Tipografia Minimalista Premium -->
+  <text x="400" y="590" text-anchor="middle" font-family="Segoe UI, Arial Black, sans-serif" font-weight="900" font-size="76" letter-spacing="10" fill="#ffffff">ARCANJO</text>
+  <text x="400" y="655" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="800" font-size="40" letter-spacing="24" fill="url(#green2)">TÊNIS</text>
+  <text x="400" y="708" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="600" font-size="16" letter-spacing="6" fill="#94a3b8">BIOMECÂNICA • TÁTICA • QUADRA</text>
+</svg>

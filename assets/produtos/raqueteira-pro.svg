@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="bagBody" x1="80" y1="60" x2="320" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#222a27"/>
+      <stop offset="50%" stop-color="#111614"/>
+      <stop offset="100%" stop-color="#070a09"/>
+    </linearGradient>
+    <linearGradient id="bagPanel" x1="120" y1="90" x2="290" y2="330" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1b2420"/>
+      <stop offset="100%" stop-color="#0c110f"/>
+    </linearGradient>
+    <linearGradient id="greenStripe" x1="100" y1="120" x2="290" y2="280" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1fd168"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </linearGradient>
+    <filter id="shadowB" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="16" stdDeviation="12" flood-color="#000000" flood-opacity="0.22"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="400" fill="#ffffff"/>
+
+  <!-- Mochila Raqueteira Pro Preta & Verde -->
+  <g filter="url(#shadowB)">
+    <!-- Cabo da raquete saindo do bolso térmico superior -->
+    <g transform="rotate(-14 250 110)">
+      <rect x="234" y="34" width="22" height="72" rx="5" fill="#181f1c" stroke="#2d3b34" stroke-width="2"/>
+      <path d="M234 50 L256 58 M234 66 L256 74 M234 82 L256 90" stroke="#1fd168" stroke-width="2" opacity="0.8"/>
+    </g>
+
+    <!-- Alça de mão superior -->
+    <path d="M168 78 C168 52 232 52 232 78" stroke="#18201d" stroke-width="11" stroke-linecap="round"/>
+
+    <!-- Corpo principal da mochila -->
+    <path d="M132 82 C132 66 268 66 268 82 L292 220 C298 292 292 340 258 348 H142 C108 340 102 292 108 220 Z" fill="url(#bagBody)" stroke="#26362e" stroke-width="2.5"/>
+
+    <!-- Painel frontal estruturado -->
+    <path d="M144 106 C144 94 256 94 256 106 L272 224 C276 280 268 322 246 328 H154 C132 322 124 280 128 224 Z" fill="url(#bagPanel)" stroke="#23332b" stroke-width="2"/>
+
+    <!-- Faixa diagonal verde esmeralda esportiva -->
+    <path d="M130 202 L268 156 L272 178 L128 224 Z" fill="url(#greenStripe)"/>
+    <path d="M128 232 L272 186 L273 194 L128 240 Z" fill="#c8f542" opacity="0.85"/>
+
+    <!-- Zíper frontal superior e inferior -->
+    <path d="M150 128 Q200 116 250 128" stroke="#364a40" stroke-width="3" stroke-dasharray="5 3"/>
+    <circle cx="200" cy="122" r="5" fill="#1fd168"/>
+
+    <!-- Bolso frontal inferior para tênis/bolas -->
+    <rect x="148" y="256" width="104" height="58" rx="12" fill="#0a0e0c" stroke="#22332a" stroke-width="2"/>
+    <path d="M160 272 H240" stroke="#1fd168" stroke-width="2.5" stroke-linecap="round"/>
+    <text x="200" y="297" text-anchor="middle" fill="#8fa399" font-family="system-ui,sans-serif" font-size="10" font-weight="800" letter-spacing="1.6">THERMO 40L</text>
+
+    <!-- Bolsos laterais elásticos -->
+    <path d="M108 246 C94 252 94 316 112 326" stroke="#1c2722" stroke-width="10" stroke-linecap="round"/>
+    <path d="M292 246 C306 252 306 316 288 326" stroke="#1c2722" stroke-width="10" stroke-linecap="round"/>
+  </g>
+</svg>

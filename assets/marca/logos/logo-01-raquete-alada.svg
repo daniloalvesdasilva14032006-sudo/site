@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="800" height="800">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b132b"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+    <linearGradient id="green1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <clipPath id="headClip">
+      <ellipse cx="400" cy="245" rx="72" ry="96"/>
+    </clipPath>
+  </defs>
+  <rect width="800" height="800" rx="56" fill="url(#bg1)"/>
+
+  <!-- Asas Brancas Simétricas (Esquerda e Direita) -->
+  <g fill="#ffffff">
+    <!-- Asa Esquerda -->
+    <path d="M320 260 C250 230, 185 185, 130 140 C155 190, 200 235, 285 274 Z"/>
+    <path d="M312 288 C238 270, 178 242, 132 212 C164 252, 212 284, 294 304 Z" opacity="0.92"/>
+    <path d="M316 316 C252 310, 202 296, 162 276 C196 308, 244 328, 308 332 Z" opacity="0.82"/>
+    <path d="M332 342 C282 344, 240 338, 208 326 C238 350, 276 360, 328 358 Z" opacity="0.7"/>
+    <!-- Asa Direita (espelhada exata) -->
+    <path d="M480 260 C550 230, 615 185, 670 140 C645 190, 600 235, 515 274 Z"/>
+    <path d="M488 288 C562 270, 622 242, 668 212 C636 252, 588 284, 506 304 Z" opacity="0.92"/>
+    <path d="M484 316 C548 310, 598 296, 638 276 C604 308, 556 328, 492 332 Z" opacity="0.82"/>
+    <path d="M468 342 C518 344, 560 338, 592 326 C562 350, 524 360, 472 358 Z" opacity="0.7"/>
+  </g>
+
+  <!-- Raquete Geométrica 100% Simétrica -->
+  <!-- Cordas perfeitamente retas dentro da cabeça -->
+  <g clip-path="url(#headClip)" stroke="#ffffff" stroke-width="2.4" opacity="0.55">
+    <line x1="352" y1="145" x2="352" y2="345"/>
+    <line x1="371" y1="145" x2="371" y2="345"/>
+    <line x1="390" y1="145" x2="390" y2="345"/>
+    <line x1="410" y1="145" x2="410" y2="345"/>
+    <line x1="429" y1="145" x2="429" y2="345"/>
+    <line x1="448" y1="145" x2="448" y2="345"/>
+    <line x1="325" y1="180" x2="475" y2="180"/>
+    <line x1="325" y1="202" x2="475" y2="202"/>
+    <line x1="325" y1="224" x2="475" y2="224"/>
+    <line x1="325" y1="246" x2="475" y2="246"/>
+    <line x1="325" y1="268" x2="475" y2="268"/>
+    <line x1="325" y1="290" x2="475" y2="290"/>
+    <line x1="325" y1="312" x2="475" y2="312"/>
+  </g>
+  <!-- Aro da Raquete -->
+  <ellipse cx="400" cy="245" rx="74" ry="98" fill="none" stroke="url(#green1)" stroke-width="14"/>
+  <!-- Garganta (V) da Raquete -->
+  <path d="M362 332 L390 402 L410 402 L438 332" fill="none" stroke="#ffffff" stroke-width="11" stroke-linejoin="round"/>
+  <line x1="376" y1="354" x2="424" y2="354" stroke="url(#green1)" stroke-width="6"/>
+  <!-- Cabo (Grip) -->
+  <rect x="387" y="400" width="26" height="106" rx="8" fill="#ffffff"/>
+  <path d="M387 424 L413 414 M387 446 L413 436 M387 468 L413 458 M387 490 L413 480" stroke="#0b132b" stroke-width="3.5"/>
+  <rect x="383" y="498" width="34" height="12" rx="4" fill="url(#green1)"/>
+
+  <!-- Bola de Tênis Sutil no Centro -->
+  <circle cx="400" cy="245" r="18" fill="url(#green1)"/>
+  <path d="M387 234 C394 242, 394 248, 387 256 M413 234 C406 242, 406 248, 413 256" fill="none" stroke="#0b132b" stroke-width="2.5" stroke-linecap="round"/>
+
+  <!-- Tipografia Oficial -->
+  <text x="400" y="612" text-anchor="middle" font-family="Segoe UI, Arial Black, sans-serif" font-weight="900" font-size="78" letter-spacing="8" fill="url(#green1)">ARCANJO</text>
+  <text x="400" y="676" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-weight="700" font-size="38" letter-spacing="20" fill="#ffffff">TÊNIS</text>
+  <rect x="290" y="704" width="220" height="4" rx="2" fill="url(#green1)" opacity="0.8"/>
+</svg>

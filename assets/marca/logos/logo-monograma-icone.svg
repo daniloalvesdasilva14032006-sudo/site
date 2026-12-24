@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="110 38 580 480" width="64" height="64" aria-label="Arcanjo Tênis Monograma Oficial">
+  <defs>
+    <linearGradient id="bgOfficial" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#070c12"/>
+      <stop offset="100%" stop-color="#0d1822"/>
+    </linearGradient>
+    <linearGradient id="greenOfficial" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+  </defs>
+  <rect x="110" y="38" width="580" height="480" rx="108" fill="url(#bgOfficial)"/>
+  <g transform="translate(0, 12)">
+    <!-- Monograma A oficial Arcanjo Tênis -->
+    <polygon points="400,130 220,460 282,460 400,235 518,460 580,460" fill="#ffffff"/>
+    <!-- Barra interna dinâmica em verde (asa/trajetória oficial) -->
+    <path d="M275 395 C355 345, 455 345, 575 300 C515 358, 430 398, 295 426 Z" fill="url(#greenOfficial)"/>
+    <!-- Asas esquerda -->
+    <polygon points="315,270 165,205 205,258 302,296" fill="#ffffff" opacity="0.92"/>
+    <polygon points="292,315 190,280 220,322 282,340" fill="url(#greenOfficial)" opacity="0.9"/>
+    <!-- Asas direita -->
+    <polygon points="485,270 635,205 595,258 498,296" fill="#ffffff" opacity="0.92"/>
+    <polygon points="508,315 610,280 580,322 518,340" fill="url(#greenOfficial)" opacity="0.9"/>
+    <!-- Bola de tênis oficial no ápice com costuras -->
+    <circle cx="400" cy="96" r="24" fill="url(#greenOfficial)"/>
+    <path d="M384 83 C394 93, 394 99, 384 109 M416 83 C406 93, 406 99, 416 109" fill="none" stroke="#070c12" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+</svg>

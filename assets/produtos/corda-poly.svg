@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <defs>
+    <linearGradient id="packDark" x1="80" y1="30" x2="320" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1c2420"/>
+      <stop offset="55%" stop-color="#0d1210"/>
+      <stop offset="100%" stop-color="#060908"/>
+    </linearGradient>
+    <linearGradient id="greenBand" x1="82" y1="100" x2="318" y2="140" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#15803d"/>
+      <stop offset="50%" stop-color="#1fd168"/>
+      <stop offset="100%" stop-color="#16a34a"/>
+    </linearGradient>
+    <radialGradient id="coilGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22c55e" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-15%" y="-10%" width="130%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="12" flood-color="#000000" flood-opacity="0.2"/>
+    </filter>
+  </defs>
+
+  <rect width="400" height="400" fill="#ffffff"/>
+
+  <!-- Embalagem de Corda Co-Poliéster -->
+  <g filter="url(#shadow)">
+    <rect x="86" y="34" width="228" height="332" rx="18" fill="url(#packDark)" stroke="#24352c" stroke-width="2"/>
+    <!-- Furo de gancho -->
+    <rect x="174" y="50" width="52" height="12" rx="6" fill="#ffffff"/>
+    <!-- Faixa topo verde -->
+    <rect x="86" y="80" width="228" height="44" fill="url(#greenBand)"/>
+    <text x="200" y="100" text-anchor="middle" fill="#04130a" font-family="system-ui,sans-serif" font-size="13" font-weight="900" letter-spacing="2.2">CO-POLY HEX SPIN</text>
+    <text x="200" y="116" text-anchor="middle" fill="#062212" font-family="system-ui,sans-serif" font-size="10.5" font-weight="700" letter-spacing="1.2">1.25mm · 17G · 12m SET</text>
+
+    <!-- Janela circular com rolo de corda verde -->
+    <circle cx="200" cy="224" r="78" fill="#070c0a" stroke="#1e2f26" stroke-width="3"/>
+    <circle cx="200" cy="224" r="72" fill="url(#coilGlow)"/>
+
+    <!-- Espirais da corda verde esmeralda -->
+    <circle cx="200" cy="224" r="61" stroke="#1fd168" stroke-width="4.5" opacity="0.95"/>
+    <circle cx="200" cy="224" r="54" stroke="#16a34a" stroke-width="4.2"/>
+    <circle cx="200" cy="224" r="47" stroke="#22c55e" stroke-width="4.2"/>
+    <circle cx="200" cy="224" r="40" stroke="#15803d" stroke-width="4"/>
+    <circle cx="200" cy="224" r="33" stroke="#4ade80" stroke-width="3.6"/>
+    <circle cx="200" cy="224" r="27" stroke="#16a34a" stroke-width="3.2"/>
+
+    <!-- Braçadeira / Cinta central -->
+    <rect x="188" y="156" width="24" height="36" rx="4" fill="#18221d" stroke="#2e4438" stroke-width="1.5"/>
+    <rect x="188" y="256" width="24" height="36" rx="4" fill="#18221d" stroke="#2e4438" stroke-width="1.5"/>
+
+    <!-- Brilho plástico na janela -->
+    <path d="M148 184 C166 164 198 158 228 164" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="0.22"/>
+
+    <!-- Rodapé técnico da embalagem -->
+    <text x="112" y="330" fill="#8fa399" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.3">CONTROLE</text>
+    <rect x="112" y="337" width="76" height="5" rx="2.5" fill="#1d2d25"/>
+    <rect x="112" y="337" width="66" height="5" rx="2.5" fill="#1fd168"/>
+
+    <text x="214" y="330" fill="#8fa399" font-family="system-ui,sans-serif" font-size="9.5" font-weight="700" letter-spacing="1.3">SPIN</text>
+    <rect x="214" y="337" width="76" height="5" rx="2.5" fill="#1d2d25"/>
+    <rect x="214" y="337" width="70" height="5" rx="2.5" fill="#c8f542"/>
+  </g>
+</svg>

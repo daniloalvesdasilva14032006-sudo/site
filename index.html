@@ -1,0 +1,782 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arcanjo Tênis — Achados de Tênis · Biomecânica · Tática · Quadra</title>
+  <meta name="description" content="Curadoria de raquetes, cordas, bolas e equipamentos de tênis recomendados pelo Coach Arcanjo com link direto no Mercado Livre, além de guias de biomecânica 2D e o E-book Mestre 200 Fichas.">
+
+  <!-- Ícone oficial Monograma A (do pacote Arcanjo Tênis) -->
+  <link rel="icon" type="image/svg+xml" href="assets/marca/logos/logo-monograma-icone.svg">
+
+  <!-- Fonte Inter com fallback imediato para fonte do sistema -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,500;0,600;0,700;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+
+  <!-- Folha de estilos (cores verde e preto editáveis no topo do styles.css) -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ======================================================================
+       CABEÇALHO FIXO (LOGO OFICIAL MONOGRAMA A + BUSCA + TEMA + CANAL + CATS)
+       ====================================================================== -->
+  <header class="topo">
+    <div class="topo-in">
+      <!-- LOGO OFICIAL ARCANJO TÊNIS -->
+      <a class="marca" href="#topo" aria-label="Arcanjo Tênis - Início">
+        <img class="marca-icone" src="assets/marca/logos/logo-monograma-icone.svg" alt="Monograma Oficial Arcanjo Tênis" width="42" height="42">
+        <span class="marca-txt">
+          <span class="marca-nome"><span class="arcanjo">ARCANJO</span> <span class="tenis">TÊNIS</span></span>
+          <span class="marca-sub">BIOMECÂNICA <span class="ponto">·</span> TÁTICA <span class="ponto">·</span> QUADRA</span>
+        </span>
+      </a>
+
+      <!-- BARRA DE BUSCA EM TEMPO REAL -->
+      <form class="busca" id="form-busca" role="search">
+        <input
+          type="search"
+          id="input-busca"
+          placeholder="Buscar raquete, corda, bola, grip..."
+          aria-label="Buscar produtos de tênis"
+          autocomplete="off"
+        >
+        <button type="button" class="busca-limpar" id="btn-limpar-busca" title="Limpar busca" aria-label="Limpar busca">×</button>
+        <button type="submit" title="Buscar" aria-label="Buscar">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7"></circle>
+            <line x1="20" y1="20" x2="16.65" y2="16.65"></line>
+          </svg>
+        </button>
+      </form>
+
+      <!-- ALTERNAR MODO ESCURO / CLARO -->
+      <button type="button" class="tema" id="btn-tema" title="Alternar modo escuro/claro" aria-label="Alternar tema">◐</button>
+
+      <!-- LINK DO CANAL NO TOPO — TROQUE PELO SEU LINK OFICIAL DO YOUTUBE -->
+      <a class="canal" href="https://youtube.com/@arcanjotenis" target="_blank" rel="noopener noreferrer">
+        <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true"><polygon points="2,1 11,6 2,11"/></svg>
+        <span>Ver o canal</span>
+      </a>
+    </div>
+
+    <!-- BARRA DE CATEGORIAS (LINHA 2 DO CABEÇALHO) -->
+    <nav class="cats" aria-label="Categorias de produtos">
+      <div class="cats-in">
+        <a href="#destaques" data-nav-cat="raquetes">Raquetes</a>
+        <a href="#destaques" data-nav-cat="cordas">Cordas</a>
+        <a href="#destaques" data-nav-cat="bolas">Bolas</a>
+        <a href="#destaques" data-nav-cat="overgrips">Overgrips</a>
+        <a href="#destaques" data-nav-cat="raqueteiras">Raqueteiras</a>
+        <a href="#destaques" data-nav-cat="acessorios">Acessórios</a>
+
+        <!-- PÍLULAS DE DESTAQUE À DIREITA (GUIAS 2D + E-BOOK OFICIAL 200 FICHAS) -->
+        <a class="cat-destaque-guias" href="#guias">Guias</a>
+        <a class="cat-destaque-ebook" href="ebook.html">E-book</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="topo">
+
+    <!-- ====================================================================
+         BANNER PRINCIPAL (HERO VERDE & PRETO + COACH ARCANJO 3D OFICIAL)
+         Troque a imagem .hero-arte facilmente entre:
+         - assets/marca/coach/coach-hero-cutout.png (Coach Prancheta + Bola Alada)
+         - assets/marca/coach/coach-forehand-cutout.png (Coach Forehand Contato)
+         - assets/marca/coach/coach-saque-cutout.png (Coach Saque Troféu)
+         ==================================================================== -->
+    <section class="hero" aria-label="Destaque principal Arcanjo Tênis">
+      <div class="hero-txt">
+        <span class="hero-tag">Olho do Coach · Achados Mercado Livre</span>
+        <h1>Equipamento certo pra <em>sua biomecânica</em></h1>
+        <p>Raquetes, cordas, bolas e acessórios filtrados pelo Coach Arcanjo para você evoluir na quadra — com link direto no Mercado Livre.</p>
+        <div class="hero-acoes">
+          <a class="hero-btn-primario" href="#destaques">Ver achados no Mercado Livre</a>
+          <a class="hero-btn-secundario" href="ebook.html">Conhecer o E-book 200 Fichas →</a>
+        </div>
+      </div>
+
+      <!-- PERSONAGEM PROTAGONISTA 3D OFICIAL DO ARCANJO TÊNIS (POLO BOLA ALADA) -->
+      <img class="hero-arte" src="assets/marca/coach/coach-hero-cutout.png" alt="Coach Arcanjo 3D oficial com polo Bola Alada e prancheta tática">
+    </section>
+
+    <!-- BARRA DE RESULTADOS DA BUSCA -->
+    <div class="busca-status" id="busca-status" role="status" aria-live="polite">
+      <span id="busca-status-texto"></span>
+      <button type="button" id="btn-reset-busca">Limpar busca</button>
+    </div>
+
+    <!-- ====================================================================
+         SEÇÃO 1: DESTAQUES (12 PRODUTOS COM FILTRO DE CATEGORIAS)
+         ==================================================================== -->
+    <section class="secao" id="destaques">
+      <div class="secao-topo">
+        <div>
+          <!-- EDITE A DATA DE CONFERÊNCIA DOS PREÇOS AQUI -->
+          <div class="kicker">PREÇOS CONFERIDOS EM 24/12</div>
+          <h2>Destaques</h2>
+        </div>
+
+        <!-- ABAS DE FILTRO -->
+        <div class="abas" role="tablist" aria-label="Filtrar destaques por categoria">
+          <button type="button" class="ativo" data-cat="todos">Todos</button>
+          <button type="button" data-cat="raquetes">Raquetes</button>
+          <button type="button" data-cat="cordas">Cordas</button>
+          <button type="button" data-cat="bolas">Bolas</button>
+          <button type="button" data-cat="overgrips">Overgrips</button>
+          <button type="button" data-cat="raqueteiras">Raqueteiras</button>
+          <button type="button" data-cat="acessorios">Acessórios</button>
+        </div>
+      </div>
+
+      <div class="grade" id="grade-destaques">
+
+        <!-- ================================================================
+             PRODUTO 01 — Copie este bloco <article> inteiro para adicionar outro
+             Categorias válidas em data-cat:
+             raquetes | cordas | bolas | overgrips | raqueteiras | acessorios
+             ================================================================ -->
+        <article class="card" data-cat="raquetes">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-01" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-38%</span>
+            <img src="assets/produtos/raquete-speed.jpg" alt="Raquete Head Speed MP 2026 300g">
+          </a>
+          <span class="tag">RAQUETES</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-01" target="_blank" rel="noopener noreferrer sponsored">Raquete Head Speed MP 2026 300g Auxetic 2.0</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 2.898,00</s></div>
+            <div class="por">Por <b>R$ 1.784,00</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-01" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- PRODUTO 02 -->
+        <article class="card" data-cat="raquetes">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-02" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-24%</span>
+            <img src="assets/produtos/raquete-blade.jpg" alt="Raquete Wilson Blade 98 V9 16x19">
+          </a>
+          <span class="tag">RAQUETES</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-02" target="_blank" rel="noopener noreferrer sponsored">Raquete Wilson Blade 98 V9 16x19 305g Controle</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 2.599,00</s></div>
+            <div class="por">Por <b>R$ 1.969,00</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-02" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- PRODUTO 03 -->
+        <article class="card" data-cat="overgrips">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-03" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-27%</span>
+            <img src="assets/produtos/overgrip-pack.svg" alt="Overgrip Pro Tacky Pack com 3 unidades preto">
+          </a>
+          <span class="tag">OVERGRIPS</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-03" target="_blank" rel="noopener noreferrer sponsored">Overgrip Wilson Pro / Ultra Wrap Preto (pack c/ 3)</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 44,90</s></div>
+            <div class="por">Por <b>R$ 32,96</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-03" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- PRODUTO 04 -->
+        <article class="card" data-cat="raquetes">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-04" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-22%</span>
+            <img src="assets/produtos/raquete-aero.jpg" alt="Raquete Babolat Pure Aero 100 300g">
+          </a>
+          <span class="tag">RAQUETES</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-04" target="_blank" rel="noopener noreferrer sponsored">Raquete Babolat Pure Aero 100 300g Spin Máximo</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 2.690,00</s></div>
+            <div class="por">Por <b>R$ 2.099,00</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-04" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- PRODUTO 05 -->
+        <article class="card" data-cat="cordas">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-05" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-18%</span>
+            <img src="assets/produtos/corda-poly.svg" alt="Corda Solinco Hyper-G 1.25mm co-poliéster" loading="lazy">
+          </a>
+          <span class="tag">CORDAS</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-05" target="_blank" rel="noopener noreferrer sponsored">Corda Solinco Hyper-G 17 1.25mm Co-Poliéster (set)</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 109,90</s></div>
+            <div class="por">Por <b>R$ 89,90</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-05" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- PRODUTO 06 -->
+        <article class="card" data-cat="raquetes">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-06" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-14%</span>
+            <img src="assets/produtos/raquete-drive.jpg" alt="Raquete Babolat Pure Drive 100 300g" loading="lazy">
+          </a>
+          <span class="tag">RAQUETES</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-06" target="_blank" rel="noopener noreferrer sponsored">Raquete Babolat Pure Drive 100 300g Gen11</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 2.299,00</s></div>
+            <div class="por">Por <b>R$ 1.979,00</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-06" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- PRODUTO 07 -->
+        <article class="card" data-cat="bolas">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-07" target="_blank" rel="noopener noreferrer sponsored">
+            <img src="assets/produtos/bolas-pro.jpg" alt="Bola Wilson Roland Garros tubo com 3" loading="lazy">
+          </a>
+          <span class="tag">BOLAS</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-07" target="_blank" rel="noopener noreferrer sponsored">Bola Wilson Roland Garros All Court (tubo com 3)</a></h3>
+          <div class="precos">
+            <div class="por">Por <b>R$ 74,90</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-07" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- PRODUTO 08 -->
+        <article class="card" data-cat="cordas">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-08" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-15%</span>
+            <img src="assets/produtos/corda-multi.svg" alt="Corda multifilamento conforto 1.30mm" loading="lazy">
+          </a>
+          <span class="tag">CORDAS</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-08" target="_blank" rel="noopener noreferrer sponsored">Corda Wilson Sensation 16 1.30mm Multifilamento (set)</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 75,18</s></div>
+            <div class="por">Por <b>R$ 63,90</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-08" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- PRODUTO 09 -->
+        <article class="card" data-cat="raqueteiras">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-09" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-35%</span>
+            <img src="assets/produtos/raqueteira-pro.svg" alt="Mochila Raqueteira Pro Thermo 40L" loading="lazy">
+          </a>
+          <span class="tag">RAQUETEIRAS</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-09" target="_blank" rel="noopener noreferrer sponsored">Mochila Raqueteira Pro Thermo 40L Compartimento Calçado</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 689,00</s></div>
+            <div class="por">Por <b>R$ 447,90</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-09" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- PRODUTO 10 -->
+        <article class="card" data-cat="acessorios">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-10" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-21%</span>
+            <img src="assets/produtos/acessorio-pressurizador.jpg" alt="Tubo pressurizador de bolas de tênis" loading="lazy">
+          </a>
+          <span class="tag">ACESSÓRIOS</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-10" target="_blank" rel="noopener noreferrer sponsored">Tubo Pressurizador de Bolas Pro com Manômetro (3 bolas)</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 239,00</s></div>
+            <div class="por">Por <b>R$ 188,90</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-10" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- PRODUTO 11 -->
+        <article class="card" data-cat="bolas">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-11" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-19%</span>
+            <img src="assets/produtos/bolas-pro.jpg" alt="Bola Head Tour XT Extra Duty" loading="lazy">
+          </a>
+          <span class="tag">BOLAS</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-11" target="_blank" rel="noopener noreferrer sponsored">Bola Head Tour XT Extra Duty Pressurizada (tubo c/ 3)</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 77,90</s></div>
+            <div class="por">Por <b>R$ 62,90</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-11" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- PRODUTO 12 -->
+        <article class="card" data-cat="overgrips">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-12" target="_blank" rel="noopener noreferrer sponsored">
+            <img src="assets/produtos/overgrip-pack.svg" alt="Overgrip Head Prime Tour 12 unidades" loading="lazy">
+          </a>
+          <span class="tag">OVERGRIPS</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-12" target="_blank" rel="noopener noreferrer sponsored">Overgrip Head Prime Tour Absorção Pro (pacote c/ 12)</a></h3>
+          <div class="precos">
+            <div class="por">Por <b>R$ 159,00</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-AFILIADO-12" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="vazio" id="vazio-destaques">
+        <strong>Nenhum produto encontrado nessa seleção</strong>
+        Tente limpar a busca ou escolher outra categoria acima.
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 2: OFERTAS DA QUADRA (MAIORES DESCONTOS NO MERCADO LIVRE)
+         ==================================================================== -->
+    <section class="secao" id="ofertas">
+      <div class="secao-topo">
+        <div>
+          <div class="kicker">MAIOR DESCONTO</div>
+          <h2>Ofertas da Quadra</h2>
+        </div>
+      </div>
+
+      <div class="grade" id="grade-ofertas">
+
+        <!-- OFERTA 01 -->
+        <article class="card" data-cat="raqueteiras">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-01" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-45%</span>
+            <img src="assets/produtos/raqueteira-pro.svg" alt="Mochila raqueteira 40L" loading="lazy">
+          </a>
+          <span class="tag">RAQUETEIRAS</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-01" target="_blank" rel="noopener noreferrer sponsored">Mochila Raqueteira Babolat Pure Drive Gen11 40L</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 799,90</s></div>
+            <div class="por">Por <b>R$ 439,99</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-01" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- OFERTA 02 -->
+        <article class="card" data-cat="raquetes">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-02" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-38%</span>
+            <img src="assets/produtos/raquete-speed.jpg" alt="Raquete Head Speed MP 2026" loading="lazy">
+          </a>
+          <span class="tag">RAQUETES</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-02" target="_blank" rel="noopener noreferrer sponsored">Raquete Head Speed MP 2026 300g Sinner Edition</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 2.898,00</s></div>
+            <div class="por">Por <b>R$ 1.784,00</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-02" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- OFERTA 03 -->
+        <article class="card" data-cat="bolas">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-03" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-30%</span>
+            <img src="assets/produtos/bolas-pro.jpg" alt="Bola Dunlop Grand Prix Regular Duty" loading="lazy">
+          </a>
+          <span class="tag">BOLAS</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-03" target="_blank" rel="noopener noreferrer sponsored">Bola Dunlop Grand Prix Regular Duty (tubo com 3)</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 89,90</s></div>
+            <div class="por">Por <b>R$ 63,00</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-03" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- OFERTA 04 -->
+        <article class="card" data-cat="raquetes">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-04" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-27%</span>
+            <img src="assets/produtos/raquete-aero.jpg" alt="Raquete Head Extreme MP 2026 300g" loading="lazy">
+          </a>
+          <span class="tag">RAQUETES</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-04" target="_blank" rel="noopener noreferrer sponsored">Raquete Head Extreme MP 2026 300g Spin &amp; Aceleração</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 2.587,00</s></div>
+            <div class="por">Por <b>R$ 1.882,00</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-04" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- OFERTA 05 -->
+        <article class="card" data-cat="overgrips">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-05" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-27%</span>
+            <img src="assets/produtos/overgrip-pack.svg" alt="Overgrip Wilson Ultra Wrap preto" loading="lazy">
+          </a>
+          <span class="tag">OVERGRIPS</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-05" target="_blank" rel="noopener noreferrer sponsored">Overgrip Wilson Ultra Wrap Preto Aderência Seca (3un)</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 44,90</s></div>
+            <div class="por">Por <b>R$ 32,96</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-05" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- OFERTA 06 -->
+        <article class="card" data-cat="cordas">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-06" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-25%</span>
+            <img src="assets/produtos/corda-poly.svg" alt="Corda Yonex Poly Tour Pro 1.25mm" loading="lazy">
+          </a>
+          <span class="tag">CORDAS</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-06" target="_blank" rel="noopener noreferrer sponsored">Corda Yonex Poly Tour Pro 1.25mm Macia (set 12m)</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 119,90</s></div>
+            <div class="por">Por <b>R$ 89,90</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-06" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- OFERTA 07 -->
+        <article class="card" data-cat="raquetes">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-07" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-24%</span>
+            <img src="assets/produtos/raquete-blade.jpg" alt="Raquete Wilson Blade 98 V9" loading="lazy">
+          </a>
+          <span class="tag">RAQUETES</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-07" target="_blank" rel="noopener noreferrer sponsored">Raquete Wilson Blade 98 V9 16x19 Verde Esmeralda</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 2.599,00</s></div>
+            <div class="por">Por <b>R$ 1.969,00</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-07" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+        <!-- OFERTA 08 -->
+        <article class="card" data-cat="acessorios">
+          <a class="foto" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-08" target="_blank" rel="noopener noreferrer sponsored">
+            <span class="selo">-21%</span>
+            <img src="assets/produtos/acessorio-pressurizador.jpg" alt="Pressurizador de bolas" loading="lazy">
+          </a>
+          <span class="tag">ACESSÓRIOS</span>
+          <h3><a href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-08" target="_blank" rel="noopener noreferrer sponsored">Pressurizador de Bolas Pro com Válvula de Precisão</a></h3>
+          <div class="precos">
+            <div class="de">De <s>R$ 239,00</s></div>
+            <div class="por">Por <b>R$ 188,90</b></div>
+            <div class="conferido">preço conferido em 24/12</div>
+          </div>
+          <div class="botoes">
+            <a class="btn btn-mercadolivre" href="https://mercadolivre.com/sec/SEU-LINK-OFERTA-08" target="_blank" rel="noopener noreferrer sponsored">Ver no Mercado Livre</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 3: GUIAS OFICIAIS DO COACH (PRANCHAS 3D + GIF EM LOOPING NO MODAL)
+         Clique em qualquer card para abrir a foto + texto + GIF animado!
+         ==================================================================== -->
+    <section class="secao" id="guias">
+      <div class="secao-topo">
+        <div>
+          <div class="kicker">OLHO DO COACH · PRANCHAS 3D + GIFS EM LOOPING</div>
+          <h2>Guias</h2>
+        </div>
+      </div>
+
+      <div class="guias-grade">
+
+        <!-- GUIA 01 — FOREHAND EM 4 FASES (100% COACH ARCANJO 3D) -->
+        <article class="guia-card" tabindex="0" role="button" data-gif="assets/gifs/coach-forehand-loop.gif" data-gif-label="COACH ARCANJO 3D · FOREHAND EM 4 FASES">
+          <div class="guia-thumb">
+            <img src="assets/marca/guias/prancha-3d-forehand.jpg" alt="Prancha 3D Coach Arcanjo Forehand em 4 fases" loading="lazy">
+          </div>
+          <div class="guia-body">
+            <span class="guia-tag">BIOMECÂNICA 3D + GIF</span>
+            <h3>Forehand em 4 Fases: Unit Turn, Queda, Contato e Terminação</h3>
+            <p>Ajuste o ponto de contato à frente e escolha peso de raquete (285g–300g) sem travar seu ombro.</p>
+            <span class="guia-ler">Ver guia + GIF em looping →</span>
+          </div>
+          <div class="guia-conteudo">
+            <p><strong>Olho do Coach:</strong> se a bola está saindo comprida ou travando o punho, quase sempre o problema está em pular o <em>Unit Turn</em> (preparação com giro de tronco) ou usar uma raquete pesada demais para o seu swing.</p>
+            <ul>
+              <li><strong>1. Preparação (Unit Turn):</strong> gire ombros e quadril em bloco antes de a bola cruzar a rede.</li>
+              <li><strong>2. Queda (Racket Drop):</strong> relaxe o punho deixando a cabeça da raquete cair abaixo da linha da bola.</li>
+              <li><strong>3. Contato à Frente:</strong> impacto limpo na frente do corpo com transferência de peso.</li>
+              <li><strong>4. Terminação Alta:</strong> finalize acima do ombro oposto para gerar topspin e margem sobre a rede.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- GUIA 02 — SAQUE ANTI-BANDEJA (100% COACH ARCANJO 3D) -->
+        <article class="guia-card" tabindex="0" role="button" data-gif="assets/gifs/coach-saque-loop.gif" data-gif-label="COACH ARCANJO 3D · SAQUE TROFÉU + PRONAÇÃO">
+          <div class="guia-thumb">
+            <img src="assets/marca/guias/prancha-3d-saque.jpg" alt="Prancha 3D Coach Arcanjo Saque Posição Troféu e Pronação" loading="lazy">
+          </div>
+          <div class="guia-body">
+            <span class="guia-tag">SAQUE 3D · ZERO BANDEJA</span>
+            <h3>Saque Posição Troféu + Pronação (Pare com a "Bandeja")</h3>
+            <p>Como sair do erro de waiter's tray usando empunhadura Continental e pronação real do antebraço.</p>
+            <span class="guia-ler">Ver guia + GIF em looping →</span>
+          </div>
+          <div class="guia-conteudo">
+            <p><strong>Olho do Coach:</strong> nunca ensine nem aceite saque com a raquete aberta em "bandeja" (<em>waiter's tray</em>). Além de limitar potência, tensiona diretamente o ombro.</p>
+            <ul>
+              <li><strong>Empunhadura Continental:</strong> obrigatória para permitir a pronação limpa no contato alto.</li>
+              <li><strong>Posição Troféu:</strong> ombro da frente mais alto, cotovelo alinhado e joelhos carregados antes do salto.</li>
+              <li><strong>Pronação no Impacto:</strong> o antebraço gira naturalmente para fora na hora de acelerar na bola.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- GUIA 03 — FICHA #036 DRILL DOS DOIS CONES -->
+        <article class="guia-card" tabindex="0" role="button" data-gif="assets/gifs/coach-dois-cones-loop.gif" data-gif-label="FICHA #036 · DRILL DOS DOIS CONES ANIMADO">
+          <div class="guia-thumb">
+            <img src="assets/marca/guias/ilust-dois-cones.jpg" alt="Ficha 036 Drill dos Dois Cones O Corredor do Arcanjo" loading="lazy">
+          </div>
+          <div class="guia-body">
+            <span class="guia-tag">FICHA #036 · DRILL + GIF</span>
+            <h3>Drill dos Dois Cones (O Corredor do Arcanjo)</h3>
+            <p>O treino prático com Cones A e B para eliminar atraso no fundo de quadra e acelerar o footwork.</p>
+            <span class="guia-ler">Ver diagrama + GIF em looping →</span>
+          </div>
+          <div class="guia-conteudo">
+            <p><strong>Setup na Quadra:</strong> posicione o <strong>Cone A</strong> à frente da linha de base e o <strong>Cone B</strong> logo atrás formando o Corredor (A ↔ B).</p>
+            <ul>
+              <li><strong>No Forehand:</strong> avance passando pela frente do Cone A para atacar a bola cedo.</li>
+              <li><strong>No Backhand:</strong> corte pelo corredor entre os cones A e B mantendo equilíbrio e distância de impacto.</li>
+              <li><strong>Escada de 4 Degraus:</strong> 1. Execução Limpa → 2. Controle de Alvo → 3. Altura e Ritmo → 4. Pressão e Tempo.</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- GUIA 04 — FOOTWORK & SPLIT-STEP (100% COACH ARCANJO 3D) -->
+        <article class="guia-card" tabindex="0" role="button" data-gif="assets/gifs/coach-footwork-loop.gif" data-gif-label="COACH ARCANJO 3D · SPLIT-STEP &amp; ARRANQUE">
+          <div class="guia-thumb">
+            <img src="assets/marca/guias/prancha-3d-footwork.jpg" alt="Prancha 3D Coach Arcanjo Footwork Split-Step e Projeção" loading="lazy">
+          </div>
+          <div class="guia-body">
+            <span class="guia-tag">FOOTWORK 3D + GIF</span>
+            <h3>Split-Step, Arranque Lateral e Projeção na Quadra</h3>
+            <p>Pouso silencioso na ponta dos pés no impacto do adversário para chegar inteiro em qualquer bola.</p>
+            <span class="guia-ler">Ver guia + GIF em looping →</span>
+          </div>
+          <div class="guia-conteudo">
+            <p><strong>Olho do Coach:</strong> chegar atrasado na bola não é falta de velocidade — é falta de tempo no <strong>Split-Step</strong> e de recuperação na bissetriz dos ângulos.</p>
+            <ul>
+              <li><strong>Micro-salto (Hop!):</strong> salte leve exatamente enquanto o adversário prepara o contato.</li>
+              <li><strong>Pouso silencioso:</strong> aterrisse na ponta dos pés no som da batida para disparar para qualquer lado.</li>
+              <li><strong>Frenagem limpa:</strong> passada larga para chegar e passinhos curtos para ajustar antes de bater à frente.</li>
+            </ul>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 4: ANIMAÇÕES DO COACH 3D EM LOOPING (CLIQUE PARA AMPLIAR)
+         ==================================================================== -->
+    <section class="secao" id="animacoes">
+      <div class="secao-topo">
+        <div>
+          <div class="kicker">COACH ARCANJO 3D EM MOVIMENTO · GIFS OFICIAIS</div>
+          <h2>Animações em Looping</h2>
+        </div>
+      </div>
+
+      <div class="gifs-vitrine">
+        <article class="gif-card" tabindex="0" role="button" data-gif-view="assets/gifs/coach-saque-loop.gif" data-gif-tag="SAQUE SEM BANDEJA" data-gif-title="Como Sacar: Troféu + Pronação" data-gif-desc="Toss limpo em Continental, Posição Troféu, impulsão vertical e pronação no contato alto.">
+          <div class="gif-card-midia">
+            <span class="gif-loop-selo">↻ Looping 3D</span>
+            <img src="assets/gifs/coach-saque-loop.gif" alt="GIF em looping Coach Arcanjo 3D demonstrando Saque Troféu e Pronação" loading="lazy">
+          </div>
+          <div class="gif-card-info">
+            <span class="tag">SAQUE SEM BANDEJA</span>
+            <h3>Como Sacar: Troféu + Pronação</h3>
+            <p>Toss limpo em Continental, Posição Troféu e pronação no contato alto.</p>
+          </div>
+        </article>
+
+        <article class="gif-card" tabindex="0" role="button" data-gif-view="assets/gifs/coach-forehand-loop.gif" data-gif-tag="BIOMECÂNICA 3D" data-gif-title="Forehand em 4 Fases" data-gif-desc="Unit Turn, Racket Drop, contato limpo à frente do corpo e terminação alta acima do ombro.">
+          <div class="gif-card-midia">
+            <span class="gif-loop-selo">↻ Looping 3D</span>
+            <img src="assets/gifs/coach-forehand-loop.gif" alt="GIF em looping Forehand 3D em 4 Fases Coach Arcanjo" loading="lazy">
+          </div>
+          <div class="gif-card-info">
+            <span class="tag">BIOMECÂNICA 3D</span>
+            <h3>Forehand em 4 Fases</h3>
+            <p>Unit Turn, Racket Drop, contato à frente e terminação alta contínua.</p>
+          </div>
+        </article>
+
+        <article class="gif-card" tabindex="0" role="button" data-gif-view="assets/gifs/coach-dois-cones-loop.gif" data-gif-tag="FICHA #036" data-gif-title="Drill dos Dois Cones" data-gif-desc="Contorne pela frente do Cone A após o forehand e corte o corredor entre os cones A e B após o backhand.">
+          <div class="gif-card-midia">
+            <span class="gif-loop-selo">↻ Looping</span>
+            <img src="assets/gifs/coach-dois-cones-loop.gif" alt="GIF em looping Ficha 036 Drill dos Dois Cones" loading="lazy">
+          </div>
+          <div class="gif-card-info">
+            <span class="tag">FICHA #036</span>
+            <h3>Drill dos Dois Cones</h3>
+            <p>Passagem pela frente do Cone A no forehand e corte no corredor A↔B.</p>
+          </div>
+        </article>
+
+        <article class="gif-card" tabindex="0" role="button" data-gif-view="assets/gifs/coach-footwork-loop.gif" data-gif-tag="FOOTWORK 3D · #049" data-gif-title="Split-Step &amp; Arranque Lateral" data-gif-desc="Micro-salto silencioso na ponta dos pés, pouso em base larga e arranque explosivo para o contato à frente.">
+          <div class="gif-card-midia">
+            <span class="gif-loop-selo">↻ Looping 3D</span>
+            <img src="assets/gifs/coach-footwork-loop.gif" alt="GIF em looping Split-Step e Arranque Lateral Coach Arcanjo 3D" loading="lazy">
+          </div>
+          <div class="gif-card-info">
+            <span class="tag">FOOTWORK 3D · #049</span>
+            <h3>Split-Step &amp; Arranque</h3>
+            <p>Pouso silencioso na ponta dos pés e arranque explosivo para o contato.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         SEÇÃO 5: PRODUTO PRÓPRIO — E-BOOK MESTRE ARCANJO TÊNIS (SOMENTE COMPRA)
+         ==================================================================== -->
+    <section class="ebook-banner" aria-label="E-book Oficial Arcanjo Tênis">
+      <div>
+        <div class="ebook-topo-marca">
+          <img class="ebook-crest" src="assets/marca/logos/01-Ebook-Raquete-Alada.png" alt="Logo Raquete Alada E-book Arcanjo Tênis" loading="lazy">
+          <div class="kicker" style="margin:0;">PRODUTO OFICIAL · MÉTODO ARCANJO TÊNIS</div>
+        </div>
+        <h2>Pare de improvisar na quadra com o <em>E-book Mestre</em></h2>
+        <p>2 E-books oficiais completos com a identidade <strong>Arcanjo Tênis</strong>: Biomecânica ilustrada com o Coach 3D, 200 Fichas Táticas &amp; Drills com Olho do Coach, 5 Jogos com Bola Viva, 6 Planos de Aula de 60 min e demonstrações em looping.</p>
+
+        <div class="ebook-chips">
+          <span>Básico: <strong>R$ 14,90</strong></span>
+          <span>Premium (Mais escolhido): <strong>R$ 27,90</strong></span>
+          <span>Combo VIP + Vídeos 3D: <strong>R$ 87,90</strong></span>
+        </div>
+
+        <div class="ebook-acoes">
+          <a class="ebook-btn" href="ebook.html#preco">Comprar o E-book Oficial →</a>
+          <a class="ebook-btn-sec" href="ebook.html">Ver detalhes do Kit</a>
+          <span class="ebook-garantia">✓ Acesso imediato após a compra · Garantia de 7 dias</span>
+        </div>
+      </div>
+
+      <div class="ebook-visual">
+        <img src="assets/marca/coach/coach-forehand-cutout.png" alt="Coach Arcanjo 3D executando forehand oficial com raquete verde e preta" loading="lazy">
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ======================================================================
+       RODAPÉ (4 COLUNAS — COM EMBLEMA BOLA ALADA OFICIAL)
+       ====================================================================== -->
+  <footer class="rodape">
+    <div class="rodape-in">
+
+      <div class="rodape-bloco-marca">
+        <div class="rodape-brand-row">
+          <img class="rodape-bola-alada" src="assets/marca/logos/03-Camiseta-Bola-Alada.png" alt="Logo Oficial Bola Alada Arcanjo Tênis" loading="lazy">
+          <h4 class="rodape-marca"><span>ARCANJO</span> TÊNIS</h4>
+        </div>
+        <p>Biomecânica verdadeira, tática de quadra, Escada de 4 Degraus e curadoria de equipamentos testados com o Olho do Coach — com link direto para o Mercado Livre.</p>
+      </div>
+
+      <div>
+        <h4>Categorias</h4>
+        <ul>
+          <li><a href="#destaques" data-nav-cat="raquetes">Raquetes</a></li>
+          <li><a href="#destaques" data-nav-cat="cordas">Cordas</a></li>
+          <li><a href="#destaques" data-nav-cat="bolas">Bolas</a></li>
+          <li><a href="#destaques" data-nav-cat="overgrips">Overgrips</a></li>
+          <li><a href="#destaques" data-nav-cat="raqueteiras">Raqueteiras</a></li>
+          <li><a href="#destaques" data-nav-cat="acessorios">Acessórios</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Ecossistema</h4>
+        <ul>
+          <li><a href="ebook.html">E-book Mestre (200 Fichas)</a></li>
+          <li><a href="#guias">Guias de Biomecânica 2D</a></li>
+          <li><a href="https://youtube.com/@arcanjotenis" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+          <li><a href="https://instagram.com/arcanjotenis" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+          <li><a href="https://tiktok.com/@arcanjotenis" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+        </ul>
+      </div>
+
+      <div class="rodape-bloco-afiliado">
+        <h4>Sobre os links de afiliado</h4>
+        <p>Quando você compra por um link deste site, a Arcanjo Tênis recebe uma pequena comissão do Mercado Livre e você não paga nada a mais por isso. Preços e estoque podem mudar a qualquer momento na loja.</p>
+      </div>
+
+    </div>
+
+    <div class="rodape-copy">
+      © 2026 Arcanjo Tênis · Biomecânica · Tática · Quadra
+    </div>
+  </footer>
+
+  <!-- MODAL PARA VISUALIZAR AS PRANCHAS 2D E GUIAS COMPLETOS -->
+  <dialog class="guia-modal" id="guia-modal" aria-labelledby="modal-guia-titulo">
+    <div class="modal-topo">
+      <div>
+        <span class="guia-tag" id="modal-guia-tag">OLHO DO COACH</span>
+        <h3 id="modal-guia-titulo">Título do Guia</h3>
+      </div>
+      <button type="button" class="modal-fechar" id="modal-fechar" aria-label="Fechar guia">×</button>
+    </div>
+    <div class="modal-img-wrap" id="modal-img-wrap">
+      <img id="modal-guia-img" src="" alt="">
+    </div>
+    <div class="modal-corpo" id="modal-guia-corpo"></div>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>
